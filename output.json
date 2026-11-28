@@ -1,5 +1,17 @@
 [
     {
+        "post_title": "netprevencion.app",
+        "discovered": "2026-11-28 18:17:05.229903",
+        "description": "",
+        "link": "/#/client-6d0bd93f",
+        "magnet": null,
+        "screen": "screenshots/puppeteer/netprevencionapp.png",
+        "private": false,
+        "misp_uuid": "72c4154d-54f3-59a2-8f8e-1b7a0c8c402e",
+        "group_name": "puppeteer",
+        "sector": "Unknown"
+    },
+    {
         "post_title": "Chaparral Software",
         "discovered": "2026-11-28 17:21:52.143911",
         "description": "Chaparral Software\nChaparral Software is an independent AI diagnostics and consulting firm based in Agoura Hills, California, providing technical due diligence and audits of AI initiatives.\n\n\n\nMore",
@@ -120,6 +132,78 @@
         "sector": "Education"
     },
     {
+        "post_title": "A**** S***",
+        "discovered": "2026-11-28 00:00:00",
+        "description": "",
+        "link": null,
+        "magnet": null,
+        "screen": "screenshots/netrunner/A**** S***.png",
+        "private": false,
+        "misp_uuid": "16cb6550-640d-51d3-a4fc-b7349c62884d",
+        "group_name": "netrunner",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "Finaly General Contracting Corp",
+        "discovered": "2026-11-28 00:00:00",
+        "description": "Finaly General Contracting Corp specializes in commercial interior renovations across NYC",
+        "link": null,
+        "magnet": null,
+        "screen": "screenshots/netrunner/Finaly General Contracting Corp.png",
+        "private": false,
+        "misp_uuid": "4f58f5d8-3ba2-5b5e-baa5-972b28f92db5",
+        "group_name": "netrunner",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "Instant Access",
+        "discovered": "2026-11-28 00:00:00",
+        "description": "Instant Access is the foremost company involved in the sale and rental of quality construction-related equipment.",
+        "link": null,
+        "magnet": null,
+        "screen": "screenshots/netrunner/Instant Access.png",
+        "private": false,
+        "misp_uuid": "930be2be-468e-5eb2-ad66-32a572c1256f",
+        "group_name": "netrunner",
+        "sector": "Real Estate"
+    },
+    {
+        "post_title": "Mid Atlantic Gynecologic Oncology and Pelvic Surgery Associates",
+        "discovered": "2026-11-28 00:00:00",
+        "description": "Mid Atlantic Gynecologic Oncology and Pelvic Surgery Associates (MAGOPSA) is one of the largest single groups of gynecologic oncologists in the mid-Atlantic region.",
+        "link": null,
+        "magnet": null,
+        "screen": "screenshots/netrunner/Mid Atlantic Gynecologic Oncology and Pelvic Surgery Associates.png",
+        "private": false,
+        "misp_uuid": "7bd58696-9e00-5c5b-a0f7-4d8d91a1d2b8",
+        "group_name": "netrunner",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "Precon Marine Inc",
+        "discovered": "2026-11-28 00:00:00",
+        "description": "Precon Marine, Inc. is a diversified marine contractor specializing in heavy marine construction and advanced subsea services.",
+        "link": null,
+        "magnet": null,
+        "screen": "screenshots/netrunner/Precon Marine Inc.png",
+        "private": false,
+        "misp_uuid": "1f193eac-3623-5b18-a876-a57f6f50b802",
+        "group_name": "netrunner",
+        "sector": "Real Estate"
+    },
+    {
+        "post_title": "Main Place Mall",
+        "discovered": "2026-11-28 00:00:00",
+        "description": "Main Place is part of a mixed development that combines residence, leisure, retail and dining to bring you the ultimate city-suburban lifestyle.",
+        "link": null,
+        "magnet": null,
+        "screen": "screenshots/netrunner/Main Place Mall.png",
+        "private": false,
+        "misp_uuid": "ddadfdbb-decd-538d-bbc1-d35f55a931c1",
+        "group_name": "netrunner",
+        "sector": "Retail"
+    },
+    {
         "post_title": "Delco Trailers",
         "discovered": "2026-11-27 23:21:36.569147",
         "description": "Steel trailer manufacturer data breach.",
@@ -142,17 +226,5 @@
         "misp_uuid": "68442f13-6410-5117-b8b5-d100f6f1b5b4",
         "group_name": "inc ransom",
         "sector": "Unknown"
-    },
-    {
-        "post_title": "Cinelandia S.p.A",
-        "discovered": "2026-11-27 22:21:50.114609",
-        "description": "Cinelandia S.p.A. is an Italian company that owns a large chain of modern multiplex cinemas and entertainment centers.",
-        "link": "/post/?id=f6918b84-38b7-482a-b009-74bbb49017ef",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "f98485a8-6d8d-570d-bef4-87fb2e33d88f",
-        "group_name": "inc ransom",
-        "sector": "Retail"
     }
 ]
