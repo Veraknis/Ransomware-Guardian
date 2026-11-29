@@ -1,5 +1,29 @@
 [
     {
+        "post_title": "High Rise Financial LLC",
+        "discovered": "2026-11-29 20:17:13.234176",
+        "description": "Business Services",
+        "link": "/site/blog?uuid=3c3660b1-3cdd-4e62-ac62-b457f1ee21e4",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "d56fad46-5fc3-511d-a888-3660b688cd9a",
+        "group_name": "qilin",
+        "sector": "Finance"
+    },
+    {
+        "post_title": "Digital Software & Solutions",
+        "discovered": "2026-11-29 20:17:12.260459",
+        "description": "Business Services",
+        "link": "/site/blog?uuid=5dacd25f-99d5-4a58-9804-13deb78fbce4",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "4315bf14-9afb-5c2d-a3d3-2fa84bad315e",
+        "group_name": "qilin",
+        "sector": "Technology"
+    },
+    {
         "post_title": "Illinois Telephone",
         "discovered": "2026-11-29 17:21:37.284251",
         "description": "Business Services",
@@ -154,17 +178,5 @@
         "misp_uuid": "eaa64288-fcb6-59e9-befc-aa71d389cc40",
         "group_name": "rhysida",
         "sector": "Finance"
-    },
-    {
-        "post_title": "netprevencion.app",
-        "discovered": "2026-11-28 18:17:05.229903",
-        "description": "",
-        "link": "/#/client-6d0bd93f",
-        "magnet": null,
-        "screen": "screenshots/puppeteer/netprevencionapp.png",
-        "private": false,
-        "misp_uuid": "72c4154d-54f3-59a2-8f8e-1b7a0c8c402e",
-        "group_name": "puppeteer",
-        "sector": "Unknown"
     }
 ]
