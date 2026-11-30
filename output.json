@@ -1,5 +1,53 @@
 [
     {
+        "post_title": "Foxconn",
+        "discovered": "2026-11-30 01:18:03.790750",
+        "description": "Greetings,\n\nFoxconn (Hon Hai Precision Industry) is the world's largest contract electronics manufacturer, assembling devices for Apple and others, and a major AI server maker. Its 2025 annual revenue was approximately NT$8.1 trillion (about US$257.2 billion).\n\nWe hold Foxconn's HR and recruitment backbone: 205,512 candidate records with Chinese national IDs (身份证号), 1,546 full employee identities (empNo, name, ID card, phone, unit, role), 19,734 supplier rows, 236,580 factory station-pass records, 751 bidding sessions with configs, and employee vehicle records with home addresses, 30,120 files, 12GB.\n\nOur demand is $15,000,000 in BTC, instructions to follow by email.\n\nIf you do not receive the instructions, you can find our contact information below:\n\nSESSION: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67\nEmail: whitearmorrxd@proton.me",
+        "link": "/post/foxconn",
+        "magnet": null,
+        "screen": "screenshots/whitearmor/Foxconn.png",
+        "private": false,
+        "misp_uuid": "8d9b3f38-0aef-5367-8f6a-54e41750ba6a",
+        "group_name": "whitearmor",
+        "sector": "Technology"
+    },
+    {
+        "post_title": "NeedThese",
+        "discovered": "2026-11-30 01:17:38.639745",
+        "description": "NeedThese is a technology systems integrator specializing in providing innovative technology solutions to school districts across the nation for over 25 years. They offer a wide range of products and services, including hardware, software, professional development, and AI-driven solutions, aimed at enhancing the educational experience. Their expertise in seamless integration with platforms like Google and Microsoft, along with E-rate consultation services, helps schools maximize their technology investments. NeedThese is committed to transforming the way students and educators interact with technology, ensuring it is engaging, intuitive, and future-ready.",
+        "link": "/post/?id=894e24f3-fe75-4c76-8adf-750efeeaf0b2",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "233d2033-eee0-526a-b06d-5c0b2a2db1cb",
+        "group_name": "inc ransom",
+        "sector": "Technology"
+    },
+    {
+        "post_title": "Koba Kensetsu Co., Ltd.",
+        "discovered": "2026-11-30 01:17:37.755011",
+        "description": "\"Koba Kensetsu\" (Koba Construction; in Japanese: 株式会社コバ建設) is a Japanese general contractor based in Tokyo—a family-owned business.\r\n\r\nIt was founded in March 1975 as a private firm called \"Kobayashi Kensetsu.\" The legal entity was incorporated in June 1978.",
+        "link": "/post/?id=5f632a71-e65d-4640-a692-fdff59048f94",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "cc622baf-d059-5b74-ad5a-be738c0f4b73",
+        "group_name": "inc ransom",
+        "sector": "Legal"
+    },
+    {
+        "post_title": "Myler & Szczypka",
+        "discovered": "2026-11-30 01:17:36.819456",
+        "description": "With over 25 years experience, we can help you with all your accounting needs. We are excited to announce that we have opened an additional office in Downtown Northville, and moved our Ann Arbor office to a different suite within Domino's Farms. Please refer to the Contacts page for our new addresses. Feel free to contact us if you have any questions. Our emails and phone numbers have remained the same. We appreciate your patience during this transition! Myler & Szczypka, P.C. has provided comprehensive financial services to associations, individuals and businesses since 1989. We foster long-lasting relationships with our clients through great communication, proactive service and personal integrity. We are committed to providing professional, timely, comprehensive accounting services to our clients, using a balance of innovation and practicality.",
+        "link": "/post/?id=c522f3da-3c48-4100-ad7b-4417e49de08e",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "34c4b702-224c-5f9c-99c6-7338e77bc565",
+        "group_name": "inc ransom",
+        "sector": "Finance"
+    },
+    {
         "post_title": "High Rise Financial LLC",
         "discovered": "2026-11-29 20:17:13.234176",
         "description": "Business Services",
@@ -166,17 +214,5 @@
         "misp_uuid": "f5276f7c-beab-5cb2-a197-cc84c508746d",
         "group_name": "rhysida",
         "sector": "Energy"
-    },
-    {
-        "post_title": "Gibson Hill, P.C. law firm (Houston, Texas)",
-        "discovered": "2026-11-28 23:22:42.319474",
-        "description": "Gibson Hill, P.C. law firm (Houston, Texas)\n732,795 files, 1.1 TB- File server of Gibson Hill, P.C. law firm (Houston, Texas).- 557 GB of active client files: medical records, SSN, driver licences, discovery.- 3,615 .msg emails, IT credentials, W-9, insurance, loan documents.- Client SSN scan, $500,000 settlement, Pradaxa grid.- CFA: 33% fee before suit, 40% after.\n\n\n\nMore",
-        "link": "archive.php?company=322",
-        "magnet": null,
-        "screen": "screenshots/rhysida/Gibson Hill, PC law firm (Houston, Texas).png",
-        "private": false,
-        "misp_uuid": "eaa64288-fcb6-59e9-befc-aa71d389cc40",
-        "group_name": "rhysida",
-        "sector": "Finance"
     }
 ]
