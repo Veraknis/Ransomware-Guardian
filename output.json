@@ -1,5 +1,89 @@
 [
     {
+        "post_title": "Quarles & Brady",
+        "discovered": "2026-12-03 20:21:10.629276",
+        "description": "To be announced...",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "bf68fbc3-ae19-5555-9b0c-afc3cc0b3f11",
+        "group_name": "leakeddata",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "Cedar Graphics, Inc",
+        "discovered": "2026-12-03 20:21:08.792031",
+        "description": "www.cedargraphicsinc.com\n\t\t\t\t\t\t\t\t\tCedar Graphics, Inc. is a digital printing company with 40 years of experience and numerous clients across various regions and industries. However, they were negligent in security matters and failed to properly secure client data. As a result, their clients' personal information, including identification numbers, Social Security numbers, and email addresses, was compromised and stolen. The company had the opportunity to negotiate compensation to mitigate the consequences, but due to their greed, they chose to sacrifice their reputation and clients.",
+        "link": "http://cedargraphicsinc.ebhmkoohccl45qesdbvrjqtyro2hmhkmh6vkyfyjjzfllm3ix72aqaid.onion/",
+        "magnet": null,
+        "screen": "screenshots/interlock/Cedar Graphics, Inc.png",
+        "private": false,
+        "misp_uuid": "e577c0f0-298c-56d7-b603-2b1d465e3f3b",
+        "group_name": "interlock",
+        "sector": "Technology"
+    },
+    {
+        "post_title": "Tactive Software Systems",
+        "discovered": "2026-12-03 19:16:42.642751",
+        "description": "Tactive Software Systems Pvt. Ltd. is an India-based software company specialising in Construction ERP solutions that help construction and infrastructure businesses manage projects, finance, procurement, inventory and operations efficiently.",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "d86b6ff1-d090-5a13-8ebf-a99642b13e2a",
+        "group_name": "vexy",
+        "sector": "Technology"
+    },
+    {
+        "post_title": "CEPAM Lab",
+        "discovered": "2026-12-03 19:16:41.684212",
+        "description": "Pathology laboratory specializing in anatomopathological, cytopathological, and immunohistochemical exams, based in Vilhena/RO with a unit in Porto Velho, Brazil.",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "50320b4f-cec5-59dc-b8c4-8a3778572632",
+        "group_name": "vexy",
+        "sector": "Healthcare"
+    },
+    {
+        "post_title": "Genpact",
+        "discovered": "2026-12-03 19:16:40.406818",
+        "description": "55,124 employees · 50,578 SSNs · 50,402 DOB · 11,358 salary records · sample public\nFull publication: 2026-12-19T23:59:59Z",
+        "link": "/v/genpact",
+        "magnet": null,
+        "screen": "screenshots/takahashi/Genpact.png",
+        "private": false,
+        "misp_uuid": "9004a4b0-5e7c-5741-870f-63a3ce7326a2",
+        "group_name": "takahashi",
+        "sector": "Government"
+    },
+    {
+        "post_title": "Tebra",
+        "discovered": "2026-12-03 19:16:36.945946",
+        "description": "Healthcare Services",
+        "link": "/site/blog?uuid=f34db4ff-f81a-4a4e-b9df-ab9bbeff1af3",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "d9c9e489-2be9-58a4-b6e7-60a451efafc8",
+        "group_name": "qilin",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "N****p",
+        "discovered": "2026-12-03 19:16:35.572818",
+        "description": "",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "9f4774bc-57cd-583b-8734-7a6e73c5b824",
+        "group_name": "payoutsking",
+        "sector": "Unknown"
+    },
+    {
         "post_title": "semper solaris",
         "discovered": "2026-12-03 17:21:52.333668",
         "description": "300gb",
@@ -466,77 +550,5 @@
         "misp_uuid": "18c284a0-f508-50a2-83b4-955946209875",
         "group_name": "payoutsking",
         "sector": "Unknown"
-    },
-    {
-        "post_title": "Toschi Sidran Collins & Doyle",
-        "discovered": "2026-12-02 20:21:29.063797",
-        "description": "Law Firms & Legal Services",
-        "link": "/site/blog?uuid=a12153e5-c813-49a1-a717-9b6fa54f2225",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "5ef18e6e-f412-5fc4-91a0-0d33f8ef4e7a",
-        "group_name": "qilin",
-        "sector": "Legal"
-    },
-    {
-        "post_title": "Hospital Albert Einstein",
-        "discovered": "2026-12-02 19:22:02.224640",
-        "description": "Hospital Israelita Albert Einstein is Brazil's most prestigious private hospital network — a São Paulo-based nonprofit running the country's top-ranked hospital, multiple clinics, a medical school, and research institute. Second-largest healthcare company in Brazil, annual revenue around $5.1 billion (roughly R$28 billion), \n\nWe hold Hospital Albert Einstein's entire patient and corporate ecosystem: 225,035 medical charts with CPFs and clinical data, 48.9 million REDCap research records, 86,540 salary records, 62,214 employee profiles, 2.8 million recruitment records, and financial data. 164GB.\n\nNo, we did not encrypt their systems. We focus on data extortion, rather than ransomware.\nNo, we are not the retard that hacked it in October and got arrested for it.\n\nOur demand is $12,000,000 BTC. Instructions to follow by email.\n\nIf you do not receive the instructions, our contacts can be found below:\n\nSESSION: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67\nEmail: whitearmorrxd@proton.me",
-        "link": "/post/hospital-albert-einstein",
-        "magnet": null,
-        "screen": "screenshots/whitearmor/Hospital Albert Einstein.png",
-        "private": false,
-        "misp_uuid": "7263e398-0b2a-5575-b502-615b1c06e476",
-        "group_name": "whitearmor",
-        "sector": "Technology"
-    },
-    {
-        "post_title": "Everest Leak: 15 Companies, 6.1 TB",
-        "discovered": "2026-12-02 18:17:56.364523",
-        "description": "1 posts - 1h",
-        "link": "/news/everest-leak-15-companies-6-1-tb",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "2abaf143-929d-508c-8f64-e5f75a1ec3b1",
-        "group_name": "everest",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "Toronto Metropolitan University",
-        "discovered": "2026-12-02 18:17:50.276107",
-        "description": "Country: Canada | Employees: 1000 | Revenue: $134,500,000 | Data: 40 GB | Type: personal, confidential, Contracts | Data publication: 2026-12-09 | Status: not_paid\nDMZ is a global tech incubator located at Toronto Metropolitan University that supports tech founders in building, launching, and scaling their startups. With over 2,450 startups supported and more than $2.94 billion raised across 15+ countries, DMZ offers various programs including incubators, pre-incubators, and specialized support for diverse founders. The organization also provides mentorship, legal support, and access to a network of investors and industry experts. DMZ aims to foster innovation and entrepreneurship through partnerships, educational initiatives, and community engagement.",
-        "link": "#Toronto%20Metropolitan%20University",
-        "magnet": null,
-        "screen": "screenshots/aoqin leaks/Toronto Metropolitan University.png",
-        "private": false,
-        "misp_uuid": "f15cbe6f-aebd-5cd6-bf39-0cc6bff35b59",
-        "group_name": "aoqin leaks",
-        "sector": "Technology"
-    },
-    {
-        "post_title": "PrintersPlus",
-        "discovered": "2026-12-02 18:17:49.336605",
-        "description": "Country: Canada | Employees: 13 | Revenue: $3,000,000 | Data: 90 GB | Type: personal, Contracts, banking, clientsData | Data publication: 2026-12-09 | Status: not_paid\nPrintersPlus is a trusted specialist in printing and imaging solutions. With our deep expertise in everything from printing and document management to related IT products and services, we’ve built a reputation for being client-focused and highly innovative. Our easy-to-use and competitively priced online purchasing portal has made PrintersPlus the preferred choice for both public and private sector clients.",
-        "link": "#PrintersPlus",
-        "magnet": null,
-        "screen": "screenshots/aoqin leaks/PrintersPlus.png",
-        "private": false,
-        "misp_uuid": "ad6fd34c-d4aa-587f-9e79-caee434815aa",
-        "group_name": "aoqin leaks",
-        "sector": "Government"
-    },
-    {
-        "post_title": "Btech C",
-        "discovered": "2026-12-02 18:17:48.328751",
-        "description": "Country: Spain | Employees: 400 | Revenue: $23,000,000 | Data: 100 GB | Type: Contracts, clientsData, banking, personal | Data publication: 2026-12-09 | Status: not_paid\nBtech Group specializes in industrial engineering, focusing on providing innovative and efficient solutions to meet the challenges of the industry. With over 400 engineers, they offer a wide range of services including product design, system engineering, simulation, and technical consulting. Their clients span various sectors such as automotive, aerospace, railway, chemical, and energy, aiming to enhance competitiveness through sustainable and clean technologies. Committed to quality and safety, Btech Group collaborates closely with clients to deliver tailored projects from initial design to implementation.",
-        "link": "#Btech%20C",
-        "magnet": null,
-        "screen": "screenshots/aoqin leaks/Btech C.png",
-        "private": false,
-        "misp_uuid": "19f887a4-eeee-5c0b-aa01-7b00ff046934",
-        "group_name": "aoqin leaks",
-        "sector": "Manufacturing"
     }
 ]
