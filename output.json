@@ -1,5 +1,17 @@
 [
     {
+        "post_title": "Nycers.org",
+        "discovered": "2026-12-07 00:22:12.379890",
+        "description": "Nycers.org is the official website of the New York City Employees' Retirement System (NYCERS).\r\nIt is a public pension fund, established in 1920, that manages retirement savings and benefit payments for more than 430,000 current and former New York City municipal employees (including transit workers, hospital staff, social workers, correctional officers, and others).\r\nWe are in possession of over 40 GB of company data, including individuals' personal information—full names, addresses, phone numbers, SSNs, etc.",
+        "link": "/post/?id=c5cd0f79-5cc4-4904-9d17-90ad8ba49ca4",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "8c9a65c5-ec13-596e-a116-308571cd6758",
+        "group_name": "inc ransom",
+        "sector": "Government"
+    },
+    {
         "post_title": "Unknown - United States",
         "discovered": "2026-12-06 22:23:03.546193",
         "description": "Data that is not linked or affiliated with any company, organization, or entity.",
@@ -358,17 +370,5 @@
         "misp_uuid": "44b63c45-7cf2-58a0-9757-a3e8505c745f",
         "group_name": "qilin",
         "sector": "Legal"
-    },
-    {
-        "post_title": "Estes Express Lines",
-        "discovered": "2026-12-06 00:47:00",
-        "description": "The dataset contains a substantial amount of personal and operational information related to drivers, terminals, and shipping operations.\n\nThe records contain 50,000 entries of sensitive personal, contact, and operational information relating to drivers, customers, and shipping facilities.\n\nThe personal information includes driver names, personal email addresses, phone numbers, associated with drivers, terminals, shippers, and consignees.\n\nThe operational data includes terminal information, facility addresses, gate access details, door codes, padlock codes, and rail yard access information.\n\nWe also have a large archive of dispatch messages covering multiple years, providing additional insight into shipping and dispatch operations. An account mapping file is also included, identifying confirmed existing accounts.\n\nWhat we want: $100,000 in bitcoin or monero.\n\nThe moment that timer hits zero the whole file goes public for free.\nPublication scheduled: 2026-12-26 00:47:57 UTC\nSize: 53.7 MB\nSectors: Transportation",
-        "link": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/estes-express-lines/",
-        "magnet": null,
-        "screen": "screenshots/emperador/Estes Express Lines.png",
-        "private": false,
-        "misp_uuid": "f12adde7-4c16-5d93-8357-8777a9213786",
-        "group_name": "emperador",
-        "sector": "Transportation"
     }
 ]
