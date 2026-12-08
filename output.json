@@ -1,5 +1,65 @@
 [
     {
+        "post_title": "SAATI Deutschland GmbH",
+        "discovered": "2026-12-08 07:16:11.300200",
+        "description": "SAATI Deutschland GmbH is a German manufacturing company and part of the Italian SAATI Group, specializing in the production of high-tech technical fabrics, synthetic meshes, and filtration materials for industrial applications.",
+        "link": "/posts/26482f5d-26a4-4f0e-b360-2c447c8fdba2",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "299386e7-e68e-55f8-8611-70b4ca3b760e",
+        "group_name": "payload",
+        "sector": "Manufacturing"
+    },
+    {
+        "post_title": "CeCon Computer Systems GmbH",
+        "discovered": "2026-12-08 07:16:10.293147",
+        "description": "CeCon provides IT services to Docdens, B1 Zahnärzte, and SC Dental, including the setup, administration, maintenance, and technical support of their computer networks and IT infrastructure.",
+        "link": "/posts/fc472ba9-159b-4942-8be3-e6a4ec31439a",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "662d753d-bb91-5fe2-968d-924be74a8dfb",
+        "group_name": "payload",
+        "sector": "Healthcare"
+    },
+    {
+        "post_title": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG",
+        "discovered": "2026-12-08 07:16:09.139153",
+        "description": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG is a German engineering and planning company specializing in the design, technical consulting, inspection, and implementation of elevator and vertical transportation systems, including projects for Deutsche Bahn (German Railways). The company is based in Weingarten, Germany.",
+        "link": "/posts/819553b4-661d-4c59-b7e5-e6cb833f69be",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "c65a906c-a437-589b-ad7c-d5a4fcb60e31",
+        "group_name": "payload",
+        "sector": "Professional Services"
+    },
+    {
+        "post_title": "familywall.com",
+        "discovered": "2026-12-08 07:15:49.171347",
+        "description": "Date: 2026-12-08",
+        "link": "/volume/0/familywall/",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "3e0a0745-dad5-57be-980c-e4e114d5544b",
+        "group_name": "kotik",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "Ochsner Health",
+        "discovered": "2026-12-08 06:15:58.409482",
+        "description": "Ochsner Health is a US nonprofit health system and the largest healthcare provider in Louisiana (ochsner.org, $8.4B revenue)\nToday, we are leaking the following data:\n94,794 patient records containing names, dates of birth, home addresses, mobile numbers, and email addresses\n84,408 care-program records linking patients to hypertension, diabetes, weight-management programs, including clinical status flags, medication, diagnosis, and allergy details",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "dfcd44df-59c2-5e0b-a7a5-73760027b57d",
+        "group_name": "redwire",
+        "sector": "Healthcare"
+    },
+    {
         "post_title": "ExxonMobil",
         "discovered": "2026-12-08 03:20:15.152804",
         "description": "ExxonMobil is the largest Western oil supermajor, an American multinational spanning upstream exploration (Guyana, Permian), refining, chemicals, and low-carbon ventures, operating on six continents. Descended from Rockefeller's Standard Oil. Annual revenue: $332.2 billion (2025), net income $28.8 billion.\n\nWe hold ExxonMobil's 3,024 contactable personnel and 27,290 identities including their Terminal Fast Pass directory, landowner records with addresses and GPS, 220,723 procurement records, supplier networks, executive rosters, and 164GB of corporate data.\n\nOur demand is $10,000,000 in BTC/XMR. Also, do these retards on X expect us to demand wire transfers??\n\nInstructions to follow by email.\n\nIf you do not receive them, our contact information can be found below:\n\nSession: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67\nEmail: whitearmorrxd@proton.me",
