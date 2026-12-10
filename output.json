@@ -1,5 +1,125 @@
 [
     {
+        "post_title": "Kompanero Data Breach",
+        "discovered": "2026-12-10 05:15:02.931407",
+        "description": "Kompanero (kompanero.in) is an established Indian handcrafted leather goods brand operated by ASG Kompanero Limited, based in Kolkata. Founded in 2014, the brand operates physical retail stores across India alongside its online store and listings on major marketplaces like Amazon, Flipkart, and Myntra.",
+        "link": "/blog/view/1796873740022746597_MNw2UZW5",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "0b23cbe4-e43c-5cca-b7fc-4cf3a8243bc2",
+        "group_name": "hyflock",
+        "sector": "Retail"
+    },
+    {
+        "post_title": "Muras Baker Jones Limited",
+        "discovered": "2026-12-10 04:15:22.375746",
+        "description": "A private British firm of chartered accountants and business advisers in Wolverhampton, the oldest in the city — founded in 1880 by Robert Muras, one of the founding members of ICAEW. Specialisms: accountancy and tax compliance, corporate services, corporate finance, tax enquiries and investigations, estate planning and exit planning, payroll, trusts, international clients, and insolvency (business recovery, CVL, CVA, IVA, bankruptcy). Member of the international MGI Worldwide network. Serves mainly local SMEs and private clients.*once the timer expires, the files will be available for sale — submit your request to the operator\nhttps://muras.co.uk",
+        "link": "http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/95/muras-baker-jones-limited",
+        "magnet": null,
+        "screen": "screenshots/space bears/Muras Baker Jones Limited.png",
+        "private": false,
+        "misp_uuid": "bb75b3fd-3cb7-5431-9241-03ae19a3a3ac",
+        "group_name": "space bears",
+        "sector": "Finance"
+    },
+    {
+        "post_title": "mypowellfirm.com",
+        "discovered": "2026-12-10 04:15:20.911475",
+        "description": "Powell Firm, LLC is a Lawrenceville, Georgia-based law firm specializing in estate planning, business law, civil litigation, personal injury, and asset protection.",
+        "link": "/breaches#088b51ce6cb14c1f62",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "a6fad6b7-2df6-5072-a26d-ff4bfb7c3ace",
+        "group_name": "scarlettgroup",
+        "sector": "Finance"
+    },
+    {
+        "post_title": "Clickbus",
+        "discovered": "2026-12-10 03:15:54.820168",
+        "description": "ClickBus is a Brazilian online bus-ticket marketplace, part of the ClickBus Group spanning LatAm, Middle East and Asia. Lets travelers search, compare and book intercity bus tickets across hundreds of operators. Multi-million monthly users, backed by Rocket Internet.\n\nWe hold ClickBus's full production database: 82 million orders with customer emails and payment details across 20.3 million Brazilian consumers, 2.5 million unique CPF tax IDs with full refund/banking records, 42.6 million trips, 6.3 million refunds, and R$9.75 billion in transaction records. 148GB.\n\nOur demand is $1,300,000 in BTC/XMR. Instructions to follow by email.\n\nIf you do not receive them, our contact information can be found below:\n\nSession: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67\nEmail: whitearmorrxd@proton.me",
+        "link": "/post/clickbus",
+        "magnet": null,
+        "screen": "screenshots/whitearmor/Clickbus.png",
+        "private": false,
+        "misp_uuid": "f4200abd-e4f8-529e-9e70-9323ce5e1c99",
+        "group_name": "whitearmor",
+        "sector": "Manufacturing"
+    },
+    {
+        "post_title": "PT. Royal Sutan Agung",
+        "discovered": "2026-12-10 01:16:16.096702",
+        "description": "GEA  merupakan brand yang dikenalkan oleh PT Royal Sutan Agung sejak tahun 1995. Perusahaan kami telah menjadi pionir dalam bidang penjualan pendingin komersial dan perlengkapan alat dapur. Produk-produknya meliputi berbagai macam kategori produk secara luas dengan kualitas yang baik dan terpercaya.",
+        "link": "",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "a8452cf2-df4b-5014-8913-8b6b262f6969",
+        "group_name": "orova",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "Bio Security",
+        "discovered": "2026-12-10 01:15:52.677090",
+        "description": "Provides chemical-free disinfection systems.",
+        "link": "/fm6dc6mxjks34nkcljks/",
+        "magnet": null,
+        "screen": "screenshots/genesis/Bio Security.png",
+        "private": false,
+        "misp_uuid": "d85490ef-e31a-51d0-b0ca-6b6aa4015c45",
+        "group_name": "genesis",
+        "sector": "Technology"
+    },
+    {
+        "post_title": "Trillium PC",
+        "discovered": "2026-12-10 01:15:51.620304",
+        "description": "A provider of IT services",
+        "link": "/490fmxwe94nmkcvx923x/",
+        "magnet": null,
+        "screen": "screenshots/genesis/Trillium PC.png",
+        "private": false,
+        "misp_uuid": "fb6ddc7f-59b1-5a60-9bc6-44074c9503d9",
+        "group_name": "genesis",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "formularios.intec.edu.do",
+        "discovered": "2026-12-10 00:16:01.657374",
+        "description": "INTEC is a higher education institution in the Dominican Republic offering a wide range of undergrad...",
+        "link": "/post/b8071310ca0cebc49b29abb914fd007f",
+        "magnet": null,
+        "screen": "screenshots/lockbit5/formulariosintecedudo.png",
+        "private": false,
+        "misp_uuid": "78c0bfd8-ea31-5c65-ab56-202837501e45",
+        "group_name": "lockbit5",
+        "sector": "Education"
+    },
+    {
+        "post_title": "eforms.ucsd.edu",
+        "discovered": "2026-12-10 00:16:00.695964",
+        "description": "The University of California, San Diego (also referred to as UC San Diego or UCSD), is a public rese...",
+        "link": "/post/e3b78cbd7547cd2e94ff70e9d9fd4f81",
+        "magnet": null,
+        "screen": "screenshots/lockbit5/eformsucsdedu.png",
+        "private": false,
+        "misp_uuid": "d2dec1d8-1765-59f9-97bc-351ec3aaaa15",
+        "group_name": "lockbit5",
+        "sector": "Education"
+    },
+    {
+        "post_title": "tools.bard.edu",
+        "discovered": "2026-12-10 00:15:59.593432",
+        "description": "Bard Early College is a multi-campus network of Bard College that provides adolescents in American p...",
+        "link": "/post/d5d52c1c596a8f5e4993b0d05a0f95b7",
+        "magnet": null,
+        "screen": "screenshots/lockbit5/toolsbardedu.png",
+        "private": false,
+        "misp_uuid": "b510205e-2268-5a0c-9beb-131bbfdfe3ff",
+        "group_name": "lockbit5",
+        "sector": "Education"
+    },
+    {
         "post_title": "Zentria",
         "discovered": "2026-12-09 23:17:25.548321",
         "description": "0",
@@ -1522,17 +1642,5 @@
         "misp_uuid": "2358019c-d323-5828-8a1f-5903da9abb29",
         "group_name": "bavacai",
         "sector": "Technology"
-    },
-    {
-        "post_title": "Radiologie et Imagerie médicale de la Capitale",
-        "discovered": "2026-12-09 03:15:30.941039",
-        "description": "Radiologie de la Capitale is a leading radiology clinic in Quebec, formerly known as RIMC, offering a wide range of diagnostic services including ultrasound, mammography, CT scans, and virtual colonoscopy. The clinic is dedicated to providing exceptional radiology services with a focus on patient care from appointment scheduling to report delivery. Their advanced technological services are complemented by a human approach throughout the diagnostic process. The intended clients include individuals seeking various radiological examinations in a timely and efficient manner",
-        "link": "/post/?id=4639d5b3-8b57-41a0-b081-92e3bb553c13",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "e7dda1c6-b60a-5671-b210-5630b3bfb92f",
-        "group_name": "inc ransom",
-        "sector": "Healthcare"
     }
 ]
