@@ -1,5 +1,41 @@
 [
     {
+        "post_title": "Fnatic",
+        "discovered": "2026-12-11 06:15:35.509026",
+        "description": "Not paid\nSize: 149.5 MB\nDate: 11·XII·2026",
+        "link": "/f/1b15d1658316196a471344cc",
+        "magnet": null,
+        "screen": "screenshots/the cabal/Fnatic.png",
+        "private": false,
+        "misp_uuid": "f3a048fa-675b-5c3e-9a36-054cb74fc616",
+        "group_name": "the cabal",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "FreedomTo - 1K",
+        "discovered": "2026-12-11 04:14:55.428406",
+        "description": "Date: 10 December 2026\nFreedomTo, a travel agency specializing in LGBTQ+ tourism, particularly aimed at gay travelers, reportedly had a leaked 130 KB JSONL file containing customers data, including first name, last name, email, phone number, and country.",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "ecbbfce7-0dab-5851-a308-68c5f71c5605",
+        "group_name": "alduin",
+        "sector": "Hospitality"
+    },
+    {
+        "post_title": "Markel",
+        "discovered": "2026-12-11 03:14:53.226503",
+        "description": "2 posts - 1h",
+        "link": "/news/markel",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "5ce1083a-dab1-5d7e-b638-c9a731437f7f",
+        "group_name": "everest",
+        "sector": "Unknown"
+    },
+    {
         "post_title": "Trucordia",
         "discovered": "2026-12-11 01:15:41.134352",
         "description": "Trucordia is one of the largest insurance brokers in the United States, providing insurance and risk management services to businesses and individuals.",
@@ -1137,90 +1173,6 @@
         "private": false,
         "misp_uuid": "516760cd-2819-5df5-bb58-0523eabc9348",
         "group_name": "the gentlemen",
-        "sector": "Manufacturing"
-    },
-    {
-        "post_title": "smalticeram.it",
-        "discovered": "2026-12-10 06:15:12.830430",
-        "description": "+39 0536 864811  , SMALTICERAM ESPAÑA, S.A. is the Spanish arm of the SMALTICERAM Group, the Italian maker of ceramic frits, glazes and colouring oxides based in Sassuolo (MO). The plant and offices sit in Onda, inside the Castellón ceramic cluster, where the company mixes and sells glazes and colours to tile producers in Spain and abroad. Invoiced revenue reached EUR 63.74 M in 2025, and close to a third of it runs with companies of its own group. Stolen: 422GB 307,227 Files",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "7f1be0e1-2abb-5551-87ef-95cdc526c9f9",
-        "group_name": "m3rx",
-        "sector": "Manufacturing"
-    },
-    {
-        "post_title": "Management, Engineering & Contracting Kinshasa",
-        "discovered": "2026-12-10 06:14:52.687322",
-        "description": "MEC-KIN (Management, Engineering & Contracting Kinshasa) is a diversified Congolese–Lebanese company founded in 2011 by the Tarhini brothers and headquartered in Kinshasa, Democratic Republic of the Congo. Visit the Mec-Kin website for company details.\n\nCore Divisions & Services\n\nMEC-KIN operates across multiple integrated sectors, including:\n• Construction & Engineering: Building, structural engineering, contracting, and concrete casting.\n• Real Estate & Facility Management: Commercial and mixed-use developments and property/facility operations.\n• Technology & Distribution: Fiber-optic networks and hardware distribution.\n• Retail: Operating international fashion and retail franchises across the region (such as LC Waikiki, FLO, Skechers, Nine West, and U.S. Polo Assn.).\n\nNotable Projects & Presence\n\n• Flagship Developments: Known for projects in Kinshasa such as Matrix Tower (located on Boulevard du 30 Juin), Le Premier Mall, City Market, and the Rose Project.\n• Locations: Headquartered in Kinshasa (Boulevard du 30 Juin), with additional presence/links in Lubumbashi, Brazzaville, and Lebanon.",
-        "link": "/blog/view/1796877589510983396_yjJx4bym",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "7c392030-b022-56ea-9365-580887e64c06",
-        "group_name": "hyflock",
-        "sector": "Real Estate"
-    },
-    {
-        "post_title": "Mexican Ministry of Energy",
-        "discovered": "2026-12-10 06:14:51.667516",
-        "description": "The Mexican Ministry of Energy (Spanish: Secretaría de Energía, abbreviated as SENER) is a key cabinet-level agency within the Mexican federal executive branch. Established in 1994, it is responsible for comprehensively formulating, directing, and coordinating Mexico’s national energy policy\n• Deputy Ministries: The Ministry of Energy comprises three core deputy ministries, which oversee hydrocarbons (Hidrocarburos), electricity (Electricidad), and planning and energy transition (Planeación y Transición Energética), respectively.\n\nCore Functions and Jurisdiction\n\n• Management of Resource Sovereignty: Exercises, on behalf of the state, the rights to develop and manage non-renewable resources such as oil and natural gas, as well as basic petrochemicals, radioactive minerals, and nuclear fuel.\n• Electricity and Energy Planning: Coordinates the nation’s medium- and long-term energy planning, and regulates and ensures the stable operation of power generation, transmission, distribution, and the public electricity supply system.\n• Energy Transition and Environmental Protection: Promotes the development of clean energy, energy diversification, and energy conservation and efficiency, ensuring that energy development complies with environmental protection and sustainable development requirements.\n• Industry Access and Regulation: Responsible for the allocation of oil and gas exploration and production blocks, the licensing and approval of energy projects, and the formulation and enforcement of relevant laws and technical standards in the energy sector.",
-        "link": "/blog/view/1796878248749305660_6Fm6iBFm",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "34f38d94-0d39-526e-8d4c-b6ae844a2eb5",
-        "group_name": "hyflock",
-        "sector": "Energy"
-    },
-    {
-        "post_title": "Kompanero Data Breach",
-        "discovered": "2026-12-10 05:15:02.931407",
-        "description": "Kompanero (kompanero.in) is an established Indian handcrafted leather goods brand operated by ASG Kompanero Limited, based in Kolkata. Founded in 2014, the brand operates physical retail stores across India alongside its online store and listings on major marketplaces like Amazon, Flipkart, and Myntra.",
-        "link": "/blog/view/1796873740022746597_MNw2UZW5",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "0b23cbe4-e43c-5cca-b7fc-4cf3a8243bc2",
-        "group_name": "hyflock",
-        "sector": "Retail"
-    },
-    {
-        "post_title": "Muras Baker Jones Limited",
-        "discovered": "2026-12-10 04:15:22.375746",
-        "description": "A private British firm of chartered accountants and business advisers in Wolverhampton, the oldest in the city — founded in 1880 by Robert Muras, one of the founding members of ICAEW. Specialisms: accountancy and tax compliance, corporate services, corporate finance, tax enquiries and investigations, estate planning and exit planning, payroll, trusts, international clients, and insolvency (business recovery, CVL, CVA, IVA, bankruptcy). Member of the international MGI Worldwide network. Serves mainly local SMEs and private clients.*once the timer expires, the files will be available for sale — submit your request to the operator\nhttps://muras.co.uk",
-        "link": "http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/95/muras-baker-jones-limited",
-        "magnet": null,
-        "screen": "screenshots/space bears/Muras Baker Jones Limited.png",
-        "private": false,
-        "misp_uuid": "bb75b3fd-3cb7-5431-9241-03ae19a3a3ac",
-        "group_name": "space bears",
-        "sector": "Finance"
-    },
-    {
-        "post_title": "mypowellfirm.com",
-        "discovered": "2026-12-10 04:15:20.911475",
-        "description": "Powell Firm, LLC is a Lawrenceville, Georgia-based law firm specializing in estate planning, business law, civil litigation, personal injury, and asset protection.",
-        "link": "/breaches#088b51ce6cb14c1f62",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "a6fad6b7-2df6-5072-a26d-ff4bfb7c3ace",
-        "group_name": "scarlettgroup",
-        "sector": "Finance"
-    },
-    {
-        "post_title": "Clickbus",
-        "discovered": "2026-12-10 03:15:54.820168",
-        "description": "ClickBus is a Brazilian online bus-ticket marketplace, part of the ClickBus Group spanning LatAm, Middle East and Asia. Lets travelers search, compare and book intercity bus tickets across hundreds of operators. Multi-million monthly users, backed by Rocket Internet.\n\nWe hold ClickBus's full production database: 82 million orders with customer emails and payment details across 20.3 million Brazilian consumers, 2.5 million unique CPF tax IDs with full refund/banking records, 42.6 million trips, 6.3 million refunds, and R$9.75 billion in transaction records. 148GB.\n\nOur demand is $1,300,000 in BTC/XMR. Instructions to follow by email.\n\nIf you do not receive them, our contact information can be found below:\n\nSession: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67\nEmail: whitearmorrxd@proton.me",
-        "link": "/post/clickbus",
-        "magnet": null,
-        "screen": "screenshots/whitearmor/Clickbus.png",
-        "private": false,
-        "misp_uuid": "f4200abd-e4f8-529e-9e70-9323ce5e1c99",
-        "group_name": "whitearmor",
         "sector": "Manufacturing"
     }
 ]
