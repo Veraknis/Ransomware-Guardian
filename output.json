@@ -1,5 +1,113 @@
 [
     {
+        "post_title": "Green Circle Growers",
+        "discovered": "2026-12-12 07:15:00.137258",
+        "description": "PENDING\nPublication scheduled: 2026-12-14T05:56:00Z\nAttachments: 1",
+        "link": "",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "de3c1145-26be-5f66-a9b8-e4624467fd37",
+        "group_name": "majinahanashi",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "Cormeilles-en-Parisis",
+        "discovered": "2026-12-12 07:14:59.187492",
+        "description": "PENDING\nPublication scheduled: 2026-12-14T05:56:00Z\nAttachments: 1",
+        "link": "",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "034807fd-187f-5201-8a95-84b4b4b88dfd",
+        "group_name": "majinahanashi",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "RW Dienstleistungs Group",
+        "discovered": "2026-12-12 07:14:58.234999",
+        "description": "PENDING\nPublication scheduled: 2026-12-14T05:56:00Z\nAttachments: 1",
+        "link": "",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "b3e66a3f-107e-504b-8b3c-eefd7a0f87da",
+        "group_name": "majinahanashi",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "WaterFund",
+        "discovered": "2026-12-12 07:14:31.882892",
+        "description": "",
+        "link": "/target/6b1642e4c0b00facb2b2b857",
+        "magnet": null,
+        "screen": "screenshots/black x/WaterFund.png",
+        "private": false,
+        "misp_uuid": "12fe2b8a-c924-55a2-9c6a-637bc541fcce",
+        "group_name": "black x",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "redbridgedta.com",
+        "discovered": "2026-12-12 06:15:02.177990",
+        "description": "Redbridge Debt & Treasury Advisory is a global financial consulting firm specializing in debt financing, treasury management, and payment optimization for businesses.",
+        "link": "/breaches#7ac4459244f57c121b",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "6ea3dae9-fb6e-599a-aace-78d7c8bb9012",
+        "group_name": "scarlettgroup",
+        "sector": "Professional Services"
+    },
+    {
+        "post_title": "coloradodefenders.us",
+        "discovered": "2026-12-12 06:15:01.154588",
+        "description": "The Colorado Office of the State Public Defender is a government agency that provides legal representation to individuals facing criminal charges who cannot afford an attorney.",
+        "link": "/breaches#2f298c356ff63eba63",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "486615c8-4edf-59c4-966c-a78888c0d3f7",
+        "group_name": "scarlettgroup",
+        "sector": "Government"
+    },
+    {
+        "post_title": "Tennsco",
+        "discovered": "2026-12-12 05:15:07.663690",
+        "description": "For over 60 years, Tennsco has been a trusted leader in steel storage. As a family‑owned company, we proudly manufacture and ship durable, American‑made products at our eight facilities in Dickson, TN. Guided by our philosophy, Storage Made Easy, we deliver quality products built to last—backed by exceptional service. Proudly made in the USA. Proudly made in Dickson, TN.",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "453e444d-05a5-521c-b2a4-e828dbc59e4f",
+        "group_name": "wallstreet",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "busykid.com",
+        "discovered": "2026-12-12 05:14:42.601789",
+        "description": "Date: 2026-12-12",
+        "link": "/volume/0/busykid/",
+        "magnet": null,
+        "screen": "screenshots/kotik/busykidcom.png",
+        "private": false,
+        "misp_uuid": "40a6b8c0-6bd6-5219-bc5f-9b81fecff2d4",
+        "group_name": "kotik",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "Pizza Hut, LLC",
+        "discovered": "2026-12-12 03:14:41.579725",
+        "description": "Size: 79 GB | Files: 5,400 | Deadline: Expired | Status: leaked\n8 years of payroll records with bank account and routing numbers, signed offer letters and compensation packages, fully executed Byte/Yum Connect MSA + 5 SOWs, signed international equipment exemption contracts, a franchisee contact database with 200+ names and emails, store-to-POS network mapping, and 300k-row production menu-platform exports.",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "af42d88c-5989-5cbd-8ece-94799aeeb9ca",
+        "group_name": "inception",
+        "sector": "Manufacturing"
+    },
+    {
         "post_title": "Nestlé",
         "discovered": "2026-12-12 01:40:29.936934",
         "description": "Nestlé S.A. is a Swiss multinational food and beverage company headquartered in Vevey, Switzerland. Founded in 1866, its portfolio spans coffee, beverages, nutrition, dairy, confectionery, pet care, and prepared foods, with brands including Nescafé, Nespresso, KitKat, Maggi, and Purina.",
@@ -645,42 +753,6 @@
         "private": false,
         "misp_uuid": "aa98b32b-3ac3-5623-98fe-cd6ece23eca4",
         "group_name": "kotik",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "Fnatic",
-        "discovered": "2026-12-11 06:15:35.509026",
-        "description": "Not paid\nSize: 149.5 MB\nDate: 11·XII·2026",
-        "link": "/f/1b15d1658316196a471344cc",
-        "magnet": null,
-        "screen": "screenshots/the cabal/Fnatic.png",
-        "private": false,
-        "misp_uuid": "f3a048fa-675b-5c3e-9a36-054cb74fc616",
-        "group_name": "the cabal",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "FreedomTo - 1K",
-        "discovered": "2026-12-11 04:14:55.428406",
-        "description": "Date: 10 December 2026\nFreedomTo, a travel agency specializing in LGBTQ+ tourism, particularly aimed at gay travelers, reportedly had a leaked 130 KB JSONL file containing customers data, including first name, last name, email, phone number, and country.",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "ecbbfce7-0dab-5851-a308-68c5f71c5605",
-        "group_name": "alduin",
-        "sector": "Hospitality"
-    },
-    {
-        "post_title": "Markel",
-        "discovered": "2026-12-11 03:14:53.226503",
-        "description": "2 posts - 1h",
-        "link": "/news/markel",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "5ce1083a-dab1-5d7e-b638-c9a731437f7f",
-        "group_name": "everest",
         "sector": "Unknown"
     }
 ]
