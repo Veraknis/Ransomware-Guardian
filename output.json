@@ -1,5 +1,53 @@
 [
     {
+        "post_title": "Waste Cost Solutions",
+        "discovered": "2026-12-13 08:15:06.436528",
+        "description": "Providing all inclusive, sustainable disposal solutions to some of the company's country's leading businesses and industries",
+        "link": "Companies/wastecostsolutions",
+        "magnet": null,
+        "screen": "screenshots/pear/Waste Cost Solutions.png",
+        "private": false,
+        "misp_uuid": "acc7b1eb-13bc-54bb-b732-d3497d0272be",
+        "group_name": "pear",
+        "sector": "Utilities"
+    },
+    {
+        "post_title": "Southern Medical Corporation, Inc.",
+        "discovered": "2026-12-13 08:15:05.482691",
+        "description": "Complete mobile cardiovascular ultrasound",
+        "link": "Companies/southernmedical",
+        "magnet": null,
+        "screen": "screenshots/pear/Southern Medical Corporation, Inc.png",
+        "private": false,
+        "misp_uuid": "95d6e3c1-74f2-53bc-bed1-b52e529ff333",
+        "group_name": "pear",
+        "sector": "Healthcare"
+    },
+    {
+        "post_title": "Physician Billing Solutions, LLC",
+        "discovered": "2026-12-13 08:15:04.504671",
+        "description": "Specializes in medical billing services",
+        "link": "Companies/pbsheartbeat",
+        "magnet": null,
+        "screen": "screenshots/pear/Physician Billing Solutions, LLC.png",
+        "private": false,
+        "misp_uuid": "c6de2ee1-5a25-5143-b273-ab1a9515c386",
+        "group_name": "pear",
+        "sector": "Healthcare"
+    },
+    {
+        "post_title": "Mississippi Department of Transportation",
+        "discovered": "2026-12-13 08:15:03.499135",
+        "description": "The Mississippi Department of Transportation is responsible for the planning, construction, and maintenance of the state's transportation infrastructure",
+        "link": "Companies/mdot",
+        "magnet": null,
+        "screen": "screenshots/pear/Mississippi Department of Transportation.png",
+        "private": false,
+        "misp_uuid": "1d734a32-db38-52c1-8ead-61c36d71e9fe",
+        "group_name": "pear",
+        "sector": "Government"
+    },
+    {
         "post_title": "Everest Leak: 11 Companies, 5.6+ TB",
         "discovered": "2026-12-13 05:14:26.768555",
         "description": "1 posts - 1h",
@@ -382,53 +430,5 @@
         "misp_uuid": "417912c4-0c79-5fd9-a8fd-946f9d190cf4",
         "group_name": "leakeddata",
         "sector": "Legal"
-    },
-    {
-        "post_title": "Green Circle Growers",
-        "discovered": "2026-12-12 07:15:00.137258",
-        "description": "PENDING\nPublication scheduled: 2026-12-14T05:56:00Z\nAttachments: 1",
-        "link": "",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "de3c1145-26be-5f66-a9b8-e4624467fd37",
-        "group_name": "majinahanashi",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "Cormeilles-en-Parisis",
-        "discovered": "2026-12-12 07:14:59.187492",
-        "description": "PENDING\nPublication scheduled: 2026-12-14T05:56:00Z\nAttachments: 1",
-        "link": "",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "034807fd-187f-5201-8a95-84b4b4b88dfd",
-        "group_name": "majinahanashi",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "RW Dienstleistungs Group",
-        "discovered": "2026-12-12 07:14:58.234999",
-        "description": "PENDING\nPublication scheduled: 2026-12-14T05:56:00Z\nAttachments: 1",
-        "link": "",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "b3e66a3f-107e-504b-8b3c-eefd7a0f87da",
-        "group_name": "majinahanashi",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "WaterFund",
-        "discovered": "2026-12-12 07:14:31.882892",
-        "description": "",
-        "link": "/target/6b1642e4c0b00facb2b2b857",
-        "magnet": null,
-        "screen": "screenshots/black x/WaterFund.png",
-        "private": false,
-        "misp_uuid": "12fe2b8a-c924-55a2-9c6a-637bc541fcce",
-        "group_name": "black x",
-        "sector": "Unknown"
     }
 ]
