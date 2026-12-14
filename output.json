@@ -1,5 +1,29 @@
 [
     {
+        "post_title": "RYBOA HAIMA TRADING CO LLC",
+        "discovered": "2026-12-14 03:14:45.504392",
+        "description": "Oilfield services contractor, Sultanate of Oman. Water haulage, well testing and intervention, valve maintenance, lifting gear inspection and certification, camp catering, manpower supply, precast and plant hire. PDO Local Community Contractor, OPAL member. Clients: PDO, Occidental Mukhaizna, Weatherford, Petrogas Rima, Daleel Petroleum, Ensign, Halliburton, Schlumberger, Al Tasnim, Al Shawamikh, Mafraq Energy, OQ.*once the timer expires, the files will be available for sale — submit your request to the operatorThe first archive of files will appear on 16 December 2026.\nhttp://ryboahaima.com",
+        "link": "http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/96/ryboa-haima-trading-co-llc",
+        "magnet": null,
+        "screen": "screenshots/space bears/RYBOA HAIMA TRADING CO LLC.png",
+        "private": false,
+        "misp_uuid": "505285be-2485-5f5e-acf9-565ac1b0d31c",
+        "group_name": "space bears",
+        "sector": "Manufacturing"
+    },
+    {
+        "post_title": "Atlantique Caisses Systèmes (ACS) | CRM DATA - 8K",
+        "discovered": "2026-12-14 02:14:25.465016",
+        "description": "Date: 14 December 2026\nAtlantique Caisses Systèmes, a company specialized in the sale and installation of payment solutions for professionals, reportedly had a leaked 8,468 KB JSONL file containing CRM data, including code, legal form, company name, trade name, contact type, telephone, mobile, phone 3, phone 4, email, website, address, address complement, postal code, city, country, customer code, SIRET number, SIRET NIC, parent company, lead source, business sector, profession, external code, delivery city, delivery address, delivery postal code, assigned sales representative, accounting code, maintenance contract, inactive status, comments, equipment details, creation date, modification date, first contact date, NAF code, VAT number.\nUntil release: 2026-12-17 00:52 UTC\n1 FILE(S) (locked)",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "948b255a-73bc-5980-9360-fc77df5ddf7a",
+        "group_name": "alduin",
+        "sector": "Government"
+    },
+    {
         "post_title": "Midea",
         "discovered": "2026-12-14 00:15:12.537205",
         "description": "Midea is a Chinese multinational appliance giant, the world's largest air-conditioner maker, plus fridges, washing machines, kitchen appliances, robotics via KUKA, headquartered in Foshan and publicly traded. FY2025 revenue hit RMB 458.5 billion (~US$66 billion), up 12% year on year, with net profit of RMB 43.9 billion.\n\nWe hold ~2.25M records: Midea's full employee directory (1.1M accounts with real names, phone numbers, emails); customer order PII with consignee names, phones, home addresses; pet-platform user data; IoT device inventories; building-management records with GPS; and 2.9GB of media.\n\nWe demand $3,000,000 in BTC/XMR. Instructions to follow by email.\n\nIf you do not receive them, you can find our contact information below:\n\nSession: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67\nEmail: whitearmorrxd@proton.me",
@@ -286,41 +310,5 @@
         "misp_uuid": "1d734a32-db38-52c1-8ead-61c36d71e9fe",
         "group_name": "pear",
         "sector": "Government"
-    },
-    {
-        "post_title": "Everest Leak: 11 Companies, 5.6+ TB",
-        "discovered": "2026-12-13 05:14:26.768555",
-        "description": "1 posts - 1h",
-        "link": "/news/everest-leak-11-companies-5-6-tb",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "947f0825-5dac-5625-8e76-80d4c5bbb40d",
-        "group_name": "everest",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "Pôle Éco-conception - 5.6K",
-        "discovered": "2026-12-13 04:13:58.584726",
-        "description": "Date: 12 December 2026\nPôle Éco-conception is the platform of the national center for eco-design in France, reportedly had a leaked 1,200 KB JSONL file containing users data, including first name, last name, email, organization, address, Twitter, Linkedin, function, activity, and owner ID.\nUntil release: 2026-12-16 22:19 UTC\n1 FILE(S) (locked)",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "6d47f2d3-305d-5df9-8d96-5b98bb7a6286",
-        "group_name": "alduin",
-        "sector": "Technology"
-    },
-    {
-        "post_title": "marchofdimes.org",
-        "discovered": "2026-12-13 01:15:37.839468",
-        "description": "March of Dimes is a nonprofit organization dedicated to improving the health of mothers and babies through research, education, advocacy, and family support.",
-        "link": "/breaches#ae5b2c6f49a355097f",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "7af8e11f-0e45-5c32-ae16-879a5c20b377",
-        "group_name": "scarlettgroup",
-        "sector": "Nonprofit"
     }
 ]
