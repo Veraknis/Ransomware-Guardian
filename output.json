@@ -1,5 +1,41 @@
 [
     {
+        "post_title": "ABB interieurs",
+        "discovered": "2026-12-15 15:15:56.153216",
+        "description": "ABB interieurs\n\n\n\n\nMore",
+        "link": "archive.php?company=338",
+        "magnet": null,
+        "screen": "screenshots/rhysida/ABB interieurs.png",
+        "private": false,
+        "misp_uuid": "f3c24f34-e2d3-5b86-aa80-d99a7707dfd1",
+        "group_name": "rhysida",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "PSK Holding Group Co., Ltd",
+        "discovered": "2026-12-15 15:15:53.381572",
+        "description": "Business Services",
+        "link": "/site/blog?uuid=380537e4-ed09-4ed0-8ba6-a749916c8532",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "0d14e7de-6786-5136-ac7f-f1b7df88d652",
+        "group_name": "qilin",
+        "sector": "Finance"
+    },
+    {
+        "post_title": "State of Alberta [UPDATE]",
+        "discovered": "2026-12-15 14:15:15.479668",
+        "description": "Status: leaked\nSize: 523GB\nState of Alberta\nOur Twitter : https://x.com/azur1337\nLEAKED\n- Wildfire data (FIRE_PROD): fires, incidents, operations, weather\n- HR & Finance (PII): employees, earnings, invoices\n- Azure Storage: 26 accounts, 415 GB\n- Aviation: aircraft, contracts, vendors\n- Databases: Oracle + SQL Server\n- Source: GitHub backup + scripts\n- Total: 523 GB\nThe Government of Alberta (alberta.ca) is the provincial government of Alberta, Canada, responsible for public administration, healthcare, education, infrastructure, natural resource management, wildfire management, and emergency services.\nAlberta has a population of approximately 5.1 million residents as of July 2026, making it Canada's fourth most populous province.\nIts capital is Edmonton, and its largest city is Calgary. The province is a major economic hub, with key industries including oil and gas, agriculture, forestry, technology, and manufacturing.",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "b43c5e6f-49bf-53dd-a0d2-b04ab8c069ba",
+        "group_name": "azur group",
+        "sector": "Government"
+    },
+    {
         "post_title": "Mineracao Santa Edwiges Extracao E Britamento Ltda",
         "discovered": "2026-12-15 12:15:23.349160",
         "description": "Data is being prepared for publication.",
@@ -610,125 +646,5 @@
         "misp_uuid": "926a6168-24e0-5f10-97e6-7068de9c10eb",
         "group_name": "qilin",
         "sector": "Unknown"
-    },
-    {
-        "post_title": "MASTERPATH INC",
-        "discovered": "2026-12-14 15:14:13.180793",
-        "description": "Textiles & Apparel\nWebsite: masterpath.org\nStolen data: 4 GB",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "fb886907-c01e-5e73-ab99-ebea3a5e5e1b",
-        "group_name": "booba team",
-        "sector": "Technology"
-    },
-    {
-        "post_title": "MASTERRESE",
-        "discovered": "2026-12-14 15:14:12.130466",
-        "description": "Consumer Goods\nWebsite: rese.fr\nStolen data: 10 GB.",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "d07aae14-3b62-5b80-bf0a-af1878b859bf",
-        "group_name": "booba team",
-        "sector": "Technology"
-    },
-    {
-        "post_title": "Envoy Source",
-        "discovered": "2026-12-14 15:14:09.941409",
-        "description": "Envoy Source specializes in custom-tailored third-party logistics (3PL) solutions, focusing on high-value electronics packaging and e-commerce logistics.We are going to upload company data soon. You will find financial data (audit, payment details,financial reports).",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "b34cdae9-e093-5901-a1d9-85dd68b4d25d",
-        "group_name": "akira",
-        "sector": "Technology"
-    },
-    {
-        "post_title": "Construction and Restoration",
-        "discovered": "2026-12-14 15:14:08.886951",
-        "description": "Guain Costruzioni e Restauri sas is based in San Biagio di Callalta in the province of Treviso.Over the course of its more than 50 years of local business as a construction company focused on residential renovations, it has specialized in the restoration and structural consolidation of historic buildings and large residential complexes such as condominiums, ensuring both minorand major maintenance.We are going to upload company data soon. You will find financial data (audit, payment details,financial reports).",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "35b86173-a099-5dfa-ab60-552a6ecc9011",
-        "group_name": "akira",
-        "sector": "Finance"
-    },
-    {
-        "post_title": "Scorziello Sasa",
-        "discovered": "2026-12-14 15:14:07.877646",
-        "description": "Scorziello SASA has been dedicated to serving fishing enthusiasts for over ninety years, focusing on research and development to meet the needs of discerning anglers.We are going to upload company data soon. You will find financial data (audit, payment details,financial reports), personal files and customers data.",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "e95ad8ca-a8df-5d9e-9597-05c0b8ad2b8b",
-        "group_name": "akira",
-        "sector": "Finance"
-    },
-    {
-        "post_title": "Chamberlain Companies",
-        "discovered": "2026-12-14 15:14:06.821811",
-        "description": "Chamberlain Companies, Inc. is a full service millwork firm, with state of the art equipment and facilities.We are going to upload company data soon. You will find financial data (audit, payment details,financial reports, invoices), employees and customers information, a bit of personal files and customers data.",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "0e508f42-e3c0-539b-ab9e-83340cf99261",
-        "group_name": "akira",
-        "sector": "Technology"
-    },
-    {
-        "post_title": "IPLOCA",
-        "discovered": "2026-12-14 15:14:05.699560",
-        "description": "During a meeting in Paris, France on 20-21 June 1966, the then leaders of the international Energy and Pipeline construction industry established the International Division of the Pipe Line Contractors Association as a division of the Pipe Line Contractors Association (PLCA) of the United States.We are going to upload company data soon. You will find financial data (audit, payment details,financial reports).",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "f5e3a234-4b61-590e-a714-06f4a5692b61",
-        "group_name": "akira",
-        "sector": "Energy"
-    },
-    {
-        "post_title": "NaturaSì, Healtion, la Finestra Dul Cielo",
-        "discovered": "2026-12-14 15:14:04.644714",
-        "description": "We are going to upload about 309.5 GB of essential corporate documents of a bunch of companies.You will find in the archives: financial data (audit, payment details,financial reports, invoices), employees and customers information (passports, Social Security Numbers, emails, phones) confidential informationand other documents with detailed personal information so on.",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "19839181-48cf-5f52-871a-234a797ab9bc",
-        "group_name": "akira",
-        "sector": "Technology"
-    },
-    {
-        "post_title": "ProTitleUSA Inc.",
-        "discovered": "2026-12-14 14:14:51.440729",
-        "description": "US · 100 · 0 · 2026-12-10",
-        "link": "/company/ProTitleUSA%20Inc.",
-        "magnet": null,
-        "screen": "screenshots/metaencryptor/ProTitleUSA Inc.png",
-        "private": false,
-        "misp_uuid": "4914cd8c-3e10-5eeb-abc4-443a21a763ac",
-        "group_name": "metaencryptor",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "Alameda County Community Food Bank",
-        "discovered": "2026-12-14 13:15:17.613564",
-        "description": "Agriculture - United States of America\nAlameda County Community Food Bank - Feeding America's 1985-2017 Food Bank of the Year - has been at the forefront of hunger relief efforts in the Bay Area since 1985. The Food Bank serves 1 in 5 Alameda County residents by distributing food through a network of 350 food pantries, soup kitchens, and other community organizations, as well as direct-distribution programs including Children's Backpack and Mobile Pantry. More than half of the food distributed is farm-fresh produce. For 13 consecutive years, Alameda County Community Food Bank has received Charity Navigator's top rating - Four Stars - ranking the organization among the top 1 percent of charities nationwide.",
-        "link": "http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/?company=127b2104-4495-428a-b460-a9d4416cb65a",
-        "magnet": null,
-        "screen": "screenshots/shiba/Alameda County Community Food Bank.png",
-        "private": false,
-        "misp_uuid": "53768f23-c3bc-5953-bac0-d89d950a70e8",
-        "group_name": "shiba",
-        "sector": "Agriculture"
     }
 ]
