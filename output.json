@@ -1,5 +1,41 @@
 [
     {
+        "post_title": "rt******ie.ru",
+        "discovered": "2026-12-16 09:15:10.166682",
+        "description": "Revenue: 19.2m$\nEmployees: 600-700\nData exfiltrated: none\nSample size: none",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "da1f9c14-d13e-5413-9d65-3ed0d8e9795f",
+        "group_name": "gorgona",
+        "sector": "Technology"
+    },
+    {
+        "post_title": "Aereo Leste",
+        "discovered": "2026-12-16 08:15:37.490961",
+        "description": "Aereo Leste\n1,172,362 files, 639.49 GB- 48 employee files: ID card, CPF, driving licence, work card, PIS, address,  phone, bank account, family data, relatives' death certificates.- Medical records: occupational health exams (ASO) with lab results  (glucose, cholesterol), NR-06/NR-22 training certificates.- Payslips, time sheets, PPE issue sheets, income-tax dependant forms.- Contracts with Vale, Suzano, VLI, Hydro, Della Volpe, Tramontina.- Customer database of 32,668 records with CPF, birth date, mother's name,  phone, e-mail and 21 web portal passwords.- 7 bank accounts with balances, ROADCARD/PAMCARD fuel cards.- Management's personal files: 44,676 photos and videos (71.9 GB), personal  medical archives, personal credit card statements.- Digital certificate password 'associacao' in a plain text file.- 2,732 unindexed scans in DOCUMENTOS DIGITALIZADOS.\n\n\n\nMore",
+        "link": "archive.php?company=339",
+        "magnet": null,
+        "screen": "screenshots/rhysida/Aereo Leste.png",
+        "private": false,
+        "misp_uuid": "aa53631d-d3e2-5845-a1c4-e86659599187",
+        "group_name": "rhysida",
+        "sector": "Healthcare"
+    },
+    {
+        "post_title": "cc***l.com",
+        "discovered": "2026-12-16 08:15:12.230994",
+        "description": "Category: Finance | Size: 349.04 GB | Release: 2026-12-25T12:12:00+00:00 | Status: Scheduled",
+        "link": "/about/announcement/72e2ad84-8d92-4c6a-aa1b-17e41bae30c7/",
+        "magnet": null,
+        "screen": "screenshots/everstake/cc***lcom.png",
+        "private": false,
+        "misp_uuid": "04ce7033-5cca-5ae5-b1d6-2394672e6deb",
+        "group_name": "everstake",
+        "sector": "Finance"
+    },
+    {
         "post_title": "C.R. Laurence Co., Inc.",
         "discovered": "2026-12-16 07:14:42.591060",
         "description": "Deadline: 2026-12-19 05:54:50 UTC",
@@ -1042,41 +1078,5 @@
         "misp_uuid": "c7b7d6fe-c172-510f-9fd2-0a4972baefe8",
         "group_name": "takahashi",
         "sector": "Finance"
-    },
-    {
-        "post_title": "Vision Resources of Central Pennsylvania",
-        "discovered": "2026-12-15 08:15:11.778868",
-        "description": "Countdown: 6d 08:17:19\nCountry: United States\nViews: 815\nSize: 103.6GB\nDate added: 2026-12-14\nRevenue $3,000,000\nEmployees 51-200",
-        "link": "http://osiris3cis6yty3tv3itsqw5ks6ovhqursfezkogmtian47synembtad.onion?post=f52fcb33c5a7e6e304b806da3c0e9c72",
-        "magnet": null,
-        "screen": "screenshots/osiris2026/Vision Resources of Central Pennsylvania.png",
-        "private": false,
-        "misp_uuid": "1baac8e3-c0c7-540b-88fd-b9fc9126f198",
-        "group_name": "osiris2026",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "Troll Systems",
-        "discovered": "2026-12-15 08:15:10.791075",
-        "description": "Countdown: 3d 08:37:33\nCountry: United States\nViews: 1,088\nSize: 1.18TB\nDate added: 2026-12-14\nRevenue $13,700,000\nEmployees 51-200",
-        "link": "http://osiris3cis6yty3tv3itsqw5ks6ovhqursfezkogmtian47synembtad.onion?post=ee12db295e428d66ca5d21a536bab633",
-        "magnet": null,
-        "screen": "screenshots/osiris2026/Troll Systems.png",
-        "private": false,
-        "misp_uuid": "1c8c7094-203e-5bb2-a6fb-257bbe8dea4d",
-        "group_name": "osiris2026",
-        "sector": "Technology"
-    },
-    {
-        "post_title": "macefield ventures",
-        "discovered": "2026-12-15 08:15:09.745923",
-        "description": "Countdown: 6d 09:04:34\nCountry: Rwanda\nViews: 3,961\nSize: 33.9GB\nDate added: 2026-12-14\nRevenue $500,000,000\nEmployees 201-500",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "e5e58dce-1c80-546d-918f-e3a419fe0af7",
-        "group_name": "osiris2026",
-        "sector": "Unknown"
     }
 ]
