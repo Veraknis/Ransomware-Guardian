@@ -1,5 +1,41 @@
 [
     {
+        "post_title": "[DISCLOSED]Shanghai Pharmaceuticals (SPH)",
+        "discovered": "2026-12-18 19:18:50.389156",
+        "description": "",
+        "link": "/r/1ae7206871f91a9f9430916a50304eedbffaaac2",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "30ccc178-90aa-5d66-8558-e8399b6ac4f6",
+        "group_name": "ransomhouse",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "[DISCLOSED]OSWALD Elektromotoren GmbH",
+        "discovered": "2026-12-18 19:18:49.243044",
+        "description": "",
+        "link": "/r/c5f69a5315aed7935acdfdcd49c47de09e84156b",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "a5a846e5-3426-5e7f-8457-36f4ff09fda7",
+        "group_name": "ransomhouse",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "City And County Of Honolulu",
+        "discovered": "2026-12-18 18:19:26.137605",
+        "description": "Government - United States of America\nCity & County of Honolulu, Hawaii is the consolidated city and county government for the State of Hawaii’s capital and the island of Oʻahu, including the City of Honolulu and several outlying islands. It operates as a local government agency with a mayor and council, providing public safety, planning, infrastructure, parks, environmental services, and resident programs such as driver licensing and motor vehicle registration.",
+        "link": "http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/?company=95b8025d-eb37-4d59-8fc6-ef0879507b50",
+        "magnet": null,
+        "screen": "screenshots/shiba/City And County Of Honolulu.png",
+        "private": false,
+        "misp_uuid": "79007e71-3d5e-5937-9a60-4690fb26ab86",
+        "group_name": "shiba",
+        "sector": "Government"
+    },
+    {
         "post_title": "Response regarding the recent CloudSEK article",
         "discovered": "2026-12-18 12:15:07.389727",
         "description": "Regarding the recent CloudSEK article: the ransomware found on our affiliate page has never been used against any victim on our DLS, in fact, it's never been used against anyone. It's there for no particular reason. The build is riddled with bugs our developer was too lazy to patch, and we simply don't care. We're a group that isn't out to destroy families, so we don't encrypt shit, data extortion is all we do, and that's the whole point of our model.",
@@ -1305,114 +1341,6 @@
         "private": false,
         "misp_uuid": "4b7dac05-9ebc-56c8-ab37-8b9ba08c9f63",
         "group_name": "netrunner",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "lonsmith.com",
-        "discovered": "2026-12-17 19:13:05.087156",
-        "description": "Lon Smith Roofing is a highly-rated roofing company based in Dallas and Fort Worth, Texas, with over...",
-        "link": "/post/75a0bd2518977f9ef806825590124afe",
-        "magnet": null,
-        "screen": "screenshots/lockbit5/lonsmithcom.png",
-        "private": false,
-        "misp_uuid": "910edab4-0e6b-5c18-b73b-7f5c5dc5ddd9",
-        "group_name": "lockbit5",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "mommyhappy.com",
-        "discovered": "2026-12-17 19:13:04.097241",
-        "description": "MommyHappy (媽咪樂) is a Taiwanese company specializing in professional residential cleaning and househ...",
-        "link": "/post/76493a0c1b56f22d5a90d785c4d21ccc",
-        "magnet": null,
-        "screen": "screenshots/lockbit5/mommyhappycom.png",
-        "private": false,
-        "misp_uuid": "c365d889-547b-5f4c-a8f0-9c177a51dfb2",
-        "group_name": "lockbit5",
-        "sector": "Services"
-    },
-    {
-        "post_title": "aumund.com",
-        "discovered": "2026-12-17 19:13:03.133049",
-        "description": "AUMUND Group specializes in bulk material handling solutions across various industries including cem...",
-        "link": "/post/947c5dc948a54a34fc24426dcbf81df9",
-        "magnet": null,
-        "screen": "screenshots/lockbit5/aumundcom.png",
-        "private": false,
-        "misp_uuid": "35487ebf-a8ba-5682-a52a-ab42a5f853d0",
-        "group_name": "lockbit5",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "Union Gap School District",
-        "discovered": "2026-12-17 19:12:38.823110",
-        "description": "Country: United States | Employees: 200 | Revenue: $10,600,000 | Data publication: 2026-12-22 | Status: negotiations\nUnion Gap School District has been serving the Union Gap community for over 150 years, providing a high-quality education focused on integrity, respect, and compassion. The district offers various programs including athletics for students in grades 6 through 8, after-school childcare, and resources for families and students. Their mission emphasizes creating a welcoming and inclusive community where every child feels valued and supported. Union Gap School District aims to empower students to be ready for future challenges through rigorous educational practices.",
-        "link": "#Union%20Gap%20School%20District",
-        "magnet": null,
-        "screen": "screenshots/aoqin leaks/Union Gap School District.png",
-        "private": false,
-        "misp_uuid": "045c512f-16a2-5d86-9712-7ad7f026beab",
-        "group_name": "aoqin leaks",
-        "sector": "Education"
-    },
-    {
-        "post_title": "Goods And Services Network Gstn",
-        "discovered": "2026-12-17 18:10:55.309887",
-        "description": "Data is being prepared for publication.",
-        "link": "/company/basaxae/",
-        "magnet": null,
-        "screen": "screenshots/bavacai/Goods And Services Network Gstn.png",
-        "private": false,
-        "misp_uuid": "2452a4c7-f896-5c54-86c8-cebd178d1495",
-        "group_name": "bavacai",
-        "sector": "Technology"
-    },
-    {
-        "post_title": "Prima Assicurazioni",
-        "discovered": "2026-12-17 17:15:49.705789",
-        "description": "direct insurance · Italy",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "dedb632a-97f4-5f85-be56-bd2104ff7726",
-        "group_name": "n0n",
-        "sector": "Finance"
-    },
-    {
-        "post_title": "PWX Solutions",
-        "discovered": "2026-12-17 17:15:47.625873",
-        "description": "Website\n: pwxsolutions.com\nRevenue\n: $15.1 Million\nPWX Solutions is a digital optimization firm specializing in the redesign and enhancement of online subscription and order management platforms for media and publishing companies. The firm works with clients to streamline customer acquisition and retention by transforming fragmented, multi-page order experiences into consolidated, user-friendly digital storefronts that clearly communicate offer benefits and reduce friction in the purchase journey.\nFeatured Client & Brand Logos\nPublishing & Media Conglomerates: Condé Nast, Bonnier Corporation, Mansueto Ventures, Sandow\nLifestyle, Fashion & Culture: Vogue, GQ, Vanity Fair, The New Yorker, Wired, Rolling Stone, Billboard, Time, Harper's Bazaar, Elle, Esquire, Cosmopolitan, Allure, W Magazine\nHome, Food & Design: Architectural Digest (AD), House Beautiful, Veranda, Country Living, Dwell, Sunset, Bon Appétit, America's Test Kitchen (ATK), Bake from Scratch, Southern Cast Iron, Louisiana Cookin', HGTV Magazine, Food Network Magazine\nBusiness, Science & Health: Forbes, Entrepreneur, National Geographic, Popular Science, Popular Mechanics, Scientific American, Men's Health, Women's Health, Prevention, Runner's World, Bicycling\nSports, Automotive & Special Interest: Sports Illustrated, Golf Digest, Car and Driver, Road & Track, Town & Country, Good Housekeeping, Woman's Day, Yankee, The Old Farmer's Almanac, CBS Watch!\nThe volume of retrieved data is 720 GB",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "774dc455-39e2-518b-827e-095cb5d83cfc",
-        "group_name": "morpheus",
-        "sector": "Media"
-    },
-    {
-        "post_title": "Gateway Medical Associates",
-        "discovered": "2026-12-17 17:15:23.279646",
-        "description": "Hospitals & Physicians Clinics\nWebsite: gatewaydoctors.com\nStolen data: 31 gb",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "ea2ba618-87de-5c78-a70b-8ec1f0be77b1",
-        "group_name": "booba team",
-        "sector": "Healthcare"
-    },
-    {
-        "post_title": "Signal Craft Technologies",
-        "discovered": "2026-12-17 16:15:17.718324",
-        "description": "Manufacturing",
-        "link": "/site/blog?uuid=be02a021-8174-4eac-9687-2f02e155d087",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "7cce9eca-40eb-56c7-890a-dfef99bff60b",
-        "group_name": "qilin",
         "sector": "Unknown"
     }
 ]
