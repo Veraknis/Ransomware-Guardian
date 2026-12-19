@@ -1,5 +1,41 @@
 [
     {
+        "post_title": "Cens",
+        "discovered": "2026-12-19 16:20:33.499870",
+        "description": "🇨🇭 / Cantonal Site\n[ FULL ]\nSize: 1 GB\nMore details about this listing will be provided shortly.",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "91fac1e8-27b9-556f-82ef-7011043b067a",
+        "group_name": "ven0m",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "[DISCLOSED]Southwest Recovery Services",
+        "discovered": "2026-12-19 16:20:29.745754",
+        "description": "",
+        "link": "/r/5f3c87a264b70d97c81bd05a674ad724296067f9",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "009971b8-7d27-5ee8-8656-826abf5d7d88",
+        "group_name": "ransomhouse",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "ExteNet Systems",
+        "discovered": "2026-12-19 16:20:28.214101",
+        "description": "Business Services",
+        "link": "/site/blog?uuid=4d0ddb9c-9e60-402f-8015-385946134c5d",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "e604acb1-1fc3-5160-8c1f-7af75ceb4aa9",
+        "group_name": "qilin",
+        "sector": "Technology"
+    },
+    {
         "post_title": "Industrial Louvers, Inc.",
         "discovered": "2026-12-19 14:18:52.883432",
         "description": "Industrial Louvers, Inc. is an American manufacturer specializing in custom architectural metal products for commercial construction.\nIts products include:\nArchitectural louvers and vents\nDecorative metal grilles\nEquipment screens\nSunshades and sun-control devices\nColumn covers\nCustom architectural metal products\n\nThe company describes itself as woman-owned and operated. Its products are manufactured and finished at its facility in Minnesota.\nTarget website: https://www.industriallouvers.com/\nFiles list on storage: louvers.txt\n615,557 Files leaked.\nPrice: $200,000\nSize: 1.59 TB",
@@ -1234,41 +1270,5 @@
         "misp_uuid": "899f7863-5f63-5a9f-b7e2-6ef8b6445c7f",
         "group_name": "alduin",
         "sector": "Technology"
-    },
-    {
-        "post_title": "[DISCLOSED]Shanghai Pharmaceuticals (SPH)",
-        "discovered": "2026-12-18 19:18:50.389156",
-        "description": "",
-        "link": "/r/1ae7206871f91a9f9430916a50304eedbffaaac2",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "30ccc178-90aa-5d66-8558-e8399b6ac4f6",
-        "group_name": "ransomhouse",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "[DISCLOSED]OSWALD Elektromotoren GmbH",
-        "discovered": "2026-12-18 19:18:49.243044",
-        "description": "",
-        "link": "/r/c5f69a5315aed7935acdfdcd49c47de09e84156b",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "a5a846e5-3426-5e7f-8457-36f4ff09fda7",
-        "group_name": "ransomhouse",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "City And County Of Honolulu",
-        "discovered": "2026-12-18 18:19:26.137605",
-        "description": "Government - United States of America\nCity & County of Honolulu, Hawaii is the consolidated city and county government for the State of Hawaii’s capital and the island of Oʻahu, including the City of Honolulu and several outlying islands. It operates as a local government agency with a mayor and council, providing public safety, planning, infrastructure, parks, environmental services, and resident programs such as driver licensing and motor vehicle registration.",
-        "link": "http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/?company=95b8025d-eb37-4d59-8fc6-ef0879507b50",
-        "magnet": null,
-        "screen": "screenshots/shiba/City And County Of Honolulu.png",
-        "private": false,
-        "misp_uuid": "79007e71-3d5e-5937-9a60-4690fb26ab86",
-        "group_name": "shiba",
-        "sector": "Government"
     }
 ]
