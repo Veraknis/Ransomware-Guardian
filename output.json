@@ -166,53 +166,5 @@
         "misp_uuid": "8c7f03a6-2459-5b86-87d5-4969cac5db6f",
         "group_name": "2027 dataleaks",
         "sector": "Legal"
-    },
-    {
-        "post_title": "Cens",
-        "discovered": "2026-12-19 16:20:33.499870",
-        "description": "🇨🇭 / Cantonal Site\n[ FULL ]\nSize: 1 GB\nMore details about this listing will be provided shortly.",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "91fac1e8-27b9-556f-82ef-7011043b067a",
-        "group_name": "ven0m",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "[DISCLOSED]Southwest Recovery Services",
-        "discovered": "2026-12-19 16:20:29.745754",
-        "description": "",
-        "link": "/r/5f3c87a264b70d97c81bd05a674ad724296067f9",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "009971b8-7d27-5ee8-8656-826abf5d7d88",
-        "group_name": "ransomhouse",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "ExteNet Systems",
-        "discovered": "2026-12-19 16:20:28.214101",
-        "description": "Business Services",
-        "link": "/site/blog?uuid=4d0ddb9c-9e60-402f-8015-385946134c5d",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "e604acb1-1fc3-5160-8c1f-7af75ceb4aa9",
-        "group_name": "qilin",
-        "sector": "Technology"
-    },
-    {
-        "post_title": "GoJitsu",
-        "discovered": "2026-12-19 16:10:00",
-        "description": "Jitsu (formerly AxleHire) US last-mile delivery carrier rebranded in 2024, running parcels for HelloFresh, EveryPlate, Factor 75 and similar brands out of its own routing and tracking stack.\n\nWe hold the live tracking database: 3,377,644 shipment records. 1,168,479 with exact street, apartment number and full mobile number, the rest with city, ZIP and coordinates; plus order IDs, masked emails, two years of delivery dates and doorstep photos.\n\nAsking $475,000(BTC/XMR) to make it disappear.\n\nEmail: meowxrahh@riseup.net\n\nFollow the instructions sent via email.\n\nSession: 05eee40acad3303b1cd00a217afeafc3c3ed08eab8a92959a070eaa8b6ac483a5a\nPublication scheduled: 2027-01-09 01:29:16 UTC\nSize: 2.4 GB\nSectors: Transportation",
-        "link": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/gojitsu/",
-        "magnet": null,
-        "screen": "screenshots/emperador/GoJitsu.png",
-        "private": false,
-        "misp_uuid": "8515058d-61a2-514d-af21-81b6dc4aea8b",
-        "group_name": "emperador",
-        "sector": "Transportation"
     }
 ]
