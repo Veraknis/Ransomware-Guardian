@@ -1,5 +1,53 @@
 [
     {
+        "post_title": "ITS InfoCom",
+        "discovered": "2026-12-22 00:20:35.772186",
+        "description": "Business Services",
+        "link": "/site/blog?uuid=2f850136-8c6d-49ba-b03e-1d70482e4c9d",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "d6108378-4341-5597-ba9a-2f314591d1a9",
+        "group_name": "qilin",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "Ravi Autos Sundar (Pvt) Ltd",
+        "discovered": "2026-12-21 23:19:08.955860",
+        "description": "Lahore-based automotive components manufacturer — high-pressure aluminium die casting, plastic injection moulding, machining and metalizing. Tier 1 supplier to Indus Motor Company and Yamaha Motor Pakistan; same entity runs the OKLA electric scooter brand.~500 GB from the company's file server. Finance, costing, tax and audit files; board and strategy material; HR records and employee photos; import/export paperwork; die casting drawings and QC data; IT and sales data. Split by division (2W two-wheelers, 4W four-wheelers) plus a folder for AYMETALS.\nhttps://ravisundar.com/",
+        "link": "http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/100/ravi-autos-sundar-pvt-ltd",
+        "magnet": null,
+        "screen": "screenshots/space bears/Ravi Autos Sundar (Pvt) Ltd.png",
+        "private": false,
+        "misp_uuid": "dfdfd4ae-5552-599d-84a3-4110d1229d44",
+        "group_name": "space bears",
+        "sector": "Finance"
+    },
+    {
+        "post_title": "Pioneer Drive Baptist Church",
+        "discovered": "2026-12-21 23:18:43.179664",
+        "description": "The Pioneer Drive Baptist Church fell victim to a cyberattack, resulting in the theft of more than 65 GB of data and over 35,000 files containing confidential information, personal documents, and internal information",
+        "link": "http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=pioneer-drive-baptist-church",
+        "magnet": null,
+        "screen": "screenshots/dark project/Pioneer Drive Baptist Church.png",
+        "private": false,
+        "misp_uuid": "b63a7b6f-9e09-5690-af38-ee99bd63791e",
+        "group_name": "dark project",
+        "sector": "Technology"
+    },
+    {
+        "post_title": "Premier Care Dental Management & Dental 365",
+        "discovered": "2026-12-21 23:18:42.128142",
+        "description": "As a result of the attack on Premier Care Dental Management and Dental 365, more than 348 GB of confidential data was stolen. This data includes more than 600,000 files containing medical records and doctors’ reports, personal information about the organization’s clients and employees, and banking and other financial data.",
+        "link": "http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=premier-care-dental-management-dental-365",
+        "magnet": null,
+        "screen": "screenshots/dark project/Premier Care Dental Management & Dental 365.png",
+        "private": false,
+        "misp_uuid": "4e9f8155-1072-5c5f-b322-ced5eab103e8",
+        "group_name": "dark project",
+        "sector": "Healthcare"
+    },
+    {
         "post_title": "Stillman Law Office",
         "discovered": "2026-12-21 22:20:18.292863",
         "description": "www.stillmanlaw.com\n\t\t\t\t\t\t\t\t\tStillman Law Office specializes in debt collection services, providing legal assistance to clients Despite a good reputation prior to this incident, they decided to cut corners on security and were negligent with records related to clients, debtors, and partners. As a result, the personal data of clients, debtors, and the vendors they worked with was compromised and stolen. They had the opportunity to negotiate, but they didn't take it. Their greed led them to sacrifice the safety of their clients and others.",
