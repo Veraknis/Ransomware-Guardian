@@ -1,5 +1,17 @@
 [
     {
+        "post_title": "bawauag",
+        "discovered": "2026-12-24 23:20:09.926899",
+        "description": "Data is being prepared for publication.",
+        "link": "/company/bawauag/",
+        "magnet": null,
+        "screen": "screenshots/bavacai/bawauag.png",
+        "private": false,
+        "misp_uuid": "605251fc-5063-58a7-b43d-c2a2ceacd098",
+        "group_name": "bavacai",
+        "sector": "Technology"
+    },
+    {
         "post_title": "Canadian Fruit & Produce",
         "discovered": "2026-12-24 20:20:33.592220",
         "description": "Grocery Retail",
@@ -466,77 +478,5 @@
         "misp_uuid": "bb74ef6f-3300-5519-ae38-2ebcd1f155ff",
         "group_name": "sanguis",
         "sector": "Retail"
-    },
-    {
-        "post_title": "Audio-Digest Foundation",
-        "discovered": "2026-12-23 23:19:15.323800",
-        "description": "",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "0bd33428-94d6-522a-ac1c-b803ea312d21",
-        "group_name": "direwolf",
-        "sector": "Nonprofit"
-    },
-    {
-        "post_title": "Detego Global",
-        "discovered": "2026-12-23 22:20:05.368360",
-        "description": "GB · 169 Gb · 0 · 2026-12-22",
-        "link": "/company/Detego%20Global",
-        "magnet": null,
-        "screen": "screenshots/metaencryptor/Detego Global.png",
-        "private": false,
-        "misp_uuid": "1cbdb0f8-ccba-5c48-bfab-93b59b6a5680",
-        "group_name": "metaencryptor",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "Ivandafish",
-        "discovered": "2026-12-23 21:19:10.654721",
-        "description": "",
-        "link": "topic.php?id=37diX3Eqr4mXTQ",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "1192a025-571c-5436-95bb-d9760944d782",
-        "group_name": "play",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "Green Newton Jamison",
-        "discovered": "2026-12-23 21:19:09.502118",
-        "description": "",
-        "link": "topic.php?id=NWvQfvfv0s8vim",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "fa456e7c-b9dc-59e9-b112-1e1f954a1241",
-        "group_name": "play",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "EZ Pay Buildings",
-        "discovered": "2026-12-23 21:19:08.023957",
-        "description": "",
-        "link": "topic.php?id=jxtwqH3mHcvSkv",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "dde9f6ff-b4df-589c-94c4-adda7eec586e",
-        "group_name": "play",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "CARSTAR",
-        "discovered": "2026-12-23 21:19:06.570346",
-        "description": "",
-        "link": "topic.php?id=hRjvlcbaenXwax",
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "243866e1-b88e-5c12-993b-16f239c9e7f4",
-        "group_name": "play",
-        "sector": "Unknown"
     }
 ]
