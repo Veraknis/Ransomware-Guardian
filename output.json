@@ -1,5 +1,17 @@
 [
     {
+        "post_title": "Ventura Securities Limited",
+        "discovered": "2026-12-25 21:19:15.546084",
+        "description": "",
+        "link": "/leak/6c21eab3-6706-48ed-be31-6a2553f6b975",
+        "magnet": null,
+        "screen": "screenshots/ammit/Ventura Securities Limited.png",
+        "private": false,
+        "misp_uuid": "9f401d35-34ed-57b5-b848-b00bab75378f",
+        "group_name": "ammit",
+        "sector": "Finance"
+    },
+    {
         "post_title": "ESMT (https://www.esmt.com.tw/en)",
         "discovered": "2026-12-25 20:19:07.056841",
         "description": "Business Services",
@@ -682,17 +694,5 @@
         "misp_uuid": "384c2e87-5681-515d-b6cf-dde7f54591b8",
         "group_name": "falcon",
         "sector": "Unknown"
-    },
-    {
-        "post_title": "bawauag",
-        "discovered": "2026-12-24 23:20:09.926899",
-        "description": "Data is being prepared for publication.",
-        "link": "/company/bawauag/",
-        "magnet": null,
-        "screen": "screenshots/bavacai/bawauag.png",
-        "private": false,
-        "misp_uuid": "605251fc-5063-58a7-b43d-c2a2ceacd098",
-        "group_name": "bavacai",
-        "sector": "Technology"
     }
 ]
