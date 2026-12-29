@@ -1,5 +1,17 @@
 [
     {
+        "post_title": "Standard Insurance",
+        "discovered": "2026-12-29 01:40:16.070035",
+        "description": "Website: https://www.standard-insurance.com | Posted: Dec 29, 2026 | Publication deadline Jan 12, 2027, 00:11 UTC",
+        "link": "/listing/672bb2ee3d61de09",
+        "magnet": null,
+        "screen": "screenshots/wasp/Standard Insurance.png",
+        "private": false,
+        "misp_uuid": "458704c9-833c-5e65-bbbe-a374e4271430",
+        "group_name": "wasp",
+        "sector": "Finance"
+    },
+    {
         "post_title": "iTalk Global Communications (iTalkBB)",
         "discovered": "2026-12-28 23:40:09.698510",
         "description": "Website: https://www.italkbb.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 20:29 UTC",
@@ -766,17 +778,5 @@
         "misp_uuid": "ba90ae30-e32a-5a55-80d8-124a3ba25127",
         "group_name": "n0n",
         "sector": "Healthcare"
-    },
-    {
-        "post_title": "GC Biopharma",
-        "discovered": "2026-12-28 02:15:27.482157",
-        "description": "Total Data: 1.72 TB: 2,391,157 Files, 8,252 Folders\r\n\r\nDocuments relating to: Alyglo GreenGene F, GC1134A / HM15421, GC1130, GC4006A (mCOVID) Lipid and other projects.\r\n\r\nThe data includes: Incident Test Report, CTD and CMC, GMP, SOP, DMF, RWD and a lot of other documentation.",
-        "link": "/post/?id=3af48c5f-7562-441c-914e-e5b2ea8b1db0",
-        "magnet": null,
-        "screen": "screenshots/inc ransom/GC Biopharma.png",
-        "private": false,
-        "misp_uuid": "dbd56719-e676-590d-91f9-e8f8fe043126",
-        "group_name": "inc ransom",
-        "sector": "Technology"
     }
 ]
