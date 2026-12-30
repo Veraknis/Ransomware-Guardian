@@ -1,5 +1,41 @@
 [
     {
+        "post_title": "Co-op Kyushu",
+        "discovered": "2026-12-30 00:40:10.034740",
+        "description": "Website: https://kyushu.coop | Posted: Dec 29, 2026 | Publication deadline Jan 12, 2027, 22:40 UTC",
+        "link": "/listing/4f936d59dec1102b",
+        "magnet": null,
+        "screen": "screenshots/wasp/Co-op Kyushu.png",
+        "private": false,
+        "misp_uuid": "c3f0d1b0-7d5c-54c7-9ac7-435ef386718c",
+        "group_name": "wasp",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "mccabes.com",
+        "discovered": "2026-12-30 00:15:14.025393",
+        "description": "More info soon\nIt seems like leadership decided not to continue discussions after holidays...\nCountdown: 167h left",
+        "link": "/leak/mccabes/",
+        "magnet": null,
+        "screen": "screenshots/2027 dataleaks/mccabescom.png",
+        "private": false,
+        "misp_uuid": "67e96d21-753b-5371-8962-d658e16f1a10",
+        "group_name": "2027 dataleaks",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "gpdgroup.com",
+        "discovered": "2026-12-30 00:15:12.998821",
+        "description": "1392 files. Disclosure would expose client project information, receivables, contractual arrangements, vendor relationships and employee access information. That could damage client confidence and attract scrutiny from clients, contractors, employees and competitors.\nCountdown: 167h left",
+        "link": "/leak/gpdgroupcom/",
+        "magnet": null,
+        "screen": "screenshots/2027 dataleaks/gpdgroupcom.png",
+        "private": false,
+        "misp_uuid": "b0aacccb-6d04-5e7a-8011-4189981e0b95",
+        "group_name": "2027 dataleaks",
+        "sector": "Technology"
+    },
+    {
         "post_title": "blendresorts.com",
         "discovered": "2026-12-29 22:16:08.413764",
         "description": "+20 221812828  , Blend Hotels and Resorts offers a diverse range of vacation experiences across multiple resorts, catering to families, couples, and wellness seekers. Their properties feature exceptional services, delightful cuisine, and a variety of activities, including water sports and spa treatments. With a focus on creating memorable moments, they provide tailored packages to enhance guests' stays. The resorts are designed to blend seamlessly into their surroundings, offering both tranquility and excitement for all types of travelers. Stolen: 512 GB. 684,706 Files",
@@ -65,7 +101,7 @@
         "description": "Software",
         "link": "/site/blog?uuid=edf87676-068a-4939-ab4a-ba8c823f6125",
         "magnet": null,
-        "screen": null,
+        "screen": "screenshots/qilin/Vertex.png",
         "private": false,
         "misp_uuid": "9408e9a6-7327-5d11-962b-931ac4c4ff54",
         "group_name": "qilin",
@@ -502,17 +538,5 @@
         "misp_uuid": "458704c9-833c-5e65-bbbe-a374e4271430",
         "group_name": "wasp",
         "sector": "Finance"
-    },
-    {
-        "post_title": "iTalk Global Communications (iTalkBB)",
-        "discovered": "2026-12-28 23:40:09.698510",
-        "description": "Website: https://www.italkbb.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 20:29 UTC",
-        "link": "/listing/7bd946f97eaa18c3",
-        "magnet": null,
-        "screen": "screenshots/wasp/iTalk Global Communications (iTalkBB).png",
-        "private": false,
-        "misp_uuid": "a6e87dfa-d031-50fa-9ba9-697287f731ac",
-        "group_name": "wasp",
-        "sector": "Technology"
     }
 ]
