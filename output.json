@@ -1,5 +1,53 @@
 [
     {
+        "post_title": "freshedgefood",
+        "discovered": "2026-12-31 21:15:58.305698",
+        "description": "size: 349.6 GiB | status: public | hosting: preparing…",
+        "link": "/a/freshedgefood/",
+        "magnet": null,
+        "screen": "screenshots/iah647/freshedgefood.png",
+        "private": false,
+        "misp_uuid": "c2eb44f5-800b-5c95-bb75-b170e8c64a0f",
+        "group_name": "iah647",
+        "sector": "Government"
+    },
+    {
+        "post_title": "rogers",
+        "discovered": "2026-12-31 20:14:35.380871",
+        "description": "Site URL: https://www.rogers.com\r\n\r\nTotal Size: 20.90 GB\r\n\r\nTotal Files: 4,324\r\n\r\nData Obtained: 4m records, Customer PII, Employee PII, Names, Email addresses, Phone numbers, Service addresses, Account and subscription data, Device identifiers, Service plans and activation dates, Work orders, Transaction records, Authentication and session data\r\n\r\n",
+        "link": null,
+        "magnet": null,
+        "screen": "screenshots/blackledger/rogers.png",
+        "private": false,
+        "misp_uuid": "bcc8d255-053c-548c-99fb-be2234fa1ce7",
+        "group_name": "blackledger",
+        "sector": "Technology"
+    },
+    {
+        "post_title": "ShopWeDo",
+        "discovered": "2026-12-31 20:13:10.884379",
+        "description": "Site URL: https://www.shopwedo.com\r\n\r\nTotal Size: 3.32 GB\r\n\r\nTotal Files: 5\r\n\r\nData Obtained: Customer PII, Business information, Billing and delivery data, Order history, Payment metadata (no card number), Purchased items, Shipping and tracking, Product catalog",
+        "link": null,
+        "magnet": null,
+        "screen": "screenshots/blackledger/ShopWeDo.png",
+        "private": false,
+        "misp_uuid": "dca5ab2b-4e2b-5790-80fc-9c15c2e0d1b6",
+        "group_name": "blackledger",
+        "sector": "Technology"
+    },
+    {
+        "post_title": "medsimple.com",
+        "discovered": "2026-12-31 18:14:49.055331",
+        "description": "MedSimple.com is a Brazilian medical education platform that provides study resources for medical students, including question banks, flashcards, recorded lectures, and exam preparation materials. It focuses on helping students learn medical subjects and prepare for residency exams.",
+        "link": "/blog/efcc06636b8343665024cac5fca80b93a04e96c5a54ccf8c4fbe7f3c1986c5c6",
+        "magnet": null,
+        "screen": "screenshots/kodot/medsimplecom.png",
+        "private": false,
+        "misp_uuid": "e4a8d900-b25d-5639-ab9c-444054c9f935",
+        "group_name": "kodot",
+        "sector": "Healthcare"
+    },
+    {
         "post_title": "Thrustmaster",
         "discovered": "2026-12-31 16:15:31.878613",
         "description": "Thrustmaster is an American designer, developer and manufacturer of joysticks, game controllers, and steering wheels for PCs and video gaming consoles. It has licensing agreements with third party brands including Airbus, Boeing, Ferrari, Gran Turismo, and the U.S. Air Force and it licenses some products under Sony's PlayStation and Microsoft's Xbox licenses, the company originally being founded in 1990 in the United States. It was acquired by the Guillemot Corporation in 1999.\n\nWe hold approximately 34 GB of data from your production and development\nplatform:\n\n  -  67,462 production customer accounts\n     and 67,461 with CRM contact GUID\n  -  773 Dynamics CRM systemusers, 482 of them corporate Guillemo\n     addresses, with names, job titles and 51 mobile numbers.\n  -  1,949 Dynamics CRM contacts\n  -  896 employee email addresses, 668 of them deduplicated to named people\n  -  3,215 mobile push tokens and 3,872 refresh tokens\n  -  2,942 Jira issues and 9,971 attachments from Thrustmaster's Yoshi project\n  -  2,077 Android and iOS release builds, plus the production JWT signing\n     key, the Azure Blob storage key, the Dynamics CRM application secret\n     and the SendGrid key.\n\nYou have 20 days to contact us and pay USD $2,000,000 in Bitcoin or Monero.\n\n\nEmails with instructions will be sent to you shortly, if you have failed to receive them, you may contact us below:\n\nSession: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67\nEmail: whitearmorrrr@proton.me",
@@ -177,90 +225,6 @@
         "private": false,
         "misp_uuid": "7eb11633-57be-532a-9759-2a763db2355c",
         "group_name": "cuckleaks",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "arnamarketing.com",
-        "discovered": "2026-12-30 21:15:08.090787",
-        "description": "ARNA MARKETING DATA BREACH. 1+ TB of healthcare operations data leaked including 160K+ PHI records, medical decision documents, employee salary history, client pricing for Aetna an...",
-        "link": "/n/arnamarketing-com",
-        "magnet": null,
-        "screen": "screenshots/brain cipher/arnamarketingcom.png",
-        "private": false,
-        "misp_uuid": "6453b388-bfc2-5711-9789-519e0b36fec5",
-        "group_name": "brain cipher",
-        "sector": "Healthcare"
-    },
-    {
-        "post_title": "US Conec",
-        "discovered": "2026-12-30 20:15:39.355835",
-        "description": "US Conec\n3,787,887, 4.3 TB1. Employee PII.Full names, Social Security numbers, dates of birth, home addresses, salaries, gender, and bonus targets.2. Identity documents.I-9 forms, W-4 forms, copies of driver licenses and Social Security cards, passports, marriage licenses.3. Medical and HR files.Doctor notes, garnishment orders, severance agreements, offer letters, payroll registers.4. Customer data.Contacts, phone numbers, emails, prices, discounts, open receivables, shipment records.5. Financial data.P&L, balance sheet, cash flow, five-year plan, dividends, bank letters, corporate cards.6. Export control.ITAR technical data, DS-4076 forms, and voluntary self-disclosure.7. Email.358,798 messages, including customer and shareholder correspondence.\n\n\n\nMore",
-        "link": "archive.php?company=367",
-        "magnet": null,
-        "screen": "screenshots/rhysida/US Conec.png",
-        "private": false,
-        "misp_uuid": "8d8fa584-424d-54c4-bfd2-5c1f01db0244",
-        "group_name": "rhysida",
-        "sector": "Finance"
-    },
-    {
-        "post_title": "Inner Net",
-        "discovered": "2026-12-30 18:15:39.259503",
-        "description": "Business Services",
-        "link": "/site/blog?uuid=ff60044e-7952-4103-9c2b-8142bf16ed45",
-        "magnet": null,
-        "screen": "screenshots/qilin/Inner Net.png",
-        "private": false,
-        "misp_uuid": "60aefa1c-7c35-5b1e-b728-8f552d395796",
-        "group_name": "qilin",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "Berger Logistik",
-        "discovered": "2026-12-30 18:15:38.186838",
-        "description": "Manufacturing",
-        "link": "/site/blog?uuid=80fe42c9-b4e8-401a-a897-5d5effc2ad98",
-        "magnet": null,
-        "screen": "screenshots/qilin/Berger Logistik.png",
-        "private": false,
-        "misp_uuid": "55704e4e-a176-5267-951a-a1a07d978c06",
-        "group_name": "qilin",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "Amerilodge Group",
-        "discovered": "2026-12-30 18:15:37.182192",
-        "description": "Hospitality",
-        "link": "/site/blog?uuid=8a59f247-d2ff-447e-ad97-446c3a7cf33e",
-        "magnet": null,
-        "screen": "screenshots/qilin/Amerilodge Group.png",
-        "private": false,
-        "misp_uuid": "6bc3c818-7aa6-5d95-8048-248cc452f48e",
-        "group_name": "qilin",
-        "sector": "Hospitality"
-    },
-    {
-        "post_title": "National Beverage",
-        "discovered": "2026-12-30 18:15:35.982775",
-        "description": "Food & Beverage",
-        "link": "/site/blog?uuid=1c300e90-37c0-4803-b5cf-9cdda31ce44d",
-        "magnet": null,
-        "screen": "screenshots/qilin/National Beverage.png",
-        "private": false,
-        "misp_uuid": "099ce802-c40e-5cc1-9c21-9bb06927c742",
-        "group_name": "qilin",
-        "sector": "Agriculture"
-    },
-    {
-        "post_title": "RJ-016 Exodus",
-        "discovered": "2026-12-30 17:14:58.391104",
-        "description": "Cryptocurrency Exchange · 591.7 MB",
-        "link": "/claims/rj-016",
-        "magnet": null,
-        "screen": "screenshots/red john/RJ-016 Exodus.png",
-        "private": false,
-        "misp_uuid": "774337f8-a4d0-5017-95bb-33c08539d22a",
-        "group_name": "red john",
         "sector": "Unknown"
     }
 ]
