@@ -1,5 +1,77 @@
 [
     {
+        "post_title": "Dieckhoff Textilsysteme",
+        "discovered": "2026-12-31 00:16:15.876416",
+        "description": "Dieckhoff Textilsysteme is a German family-owned company founded in 1931, specializing in professional textiles for hospitals, clinics, nursing homes, hotels, and restaurants. Its product range includes medical clothing, bed linen, towels, and other textile products, complemented by custom manufacturing, branding, consulting, and logistics services.",
+        "link": "/posts/15f34ed4-060d-4371-bd45-a3b9b6438453",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "f0c9a954-5c16-5ea2-9372-78156877c11b",
+        "group_name": "payload",
+        "sector": "Healthcare"
+    },
+    {
+        "post_title": "Süße Schachtel Manufaktur",
+        "discovered": "2026-12-31 00:16:14.733086",
+        "description": "Süße Schachtel Manufaktur is a German company specializing in the production of high-quality cardboard packaging and boxes for chocolates, sweets, and confectionery products. It offers both standard and customized packaging solutions, including personalized printing, embossing, and laser engraving, primarily for business customers.",
+        "link": "/posts/383dd68c-e26c-4c24-8056-9ebb3451a578",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "14900879-aa47-5126-8393-cb5200bf8f1a",
+        "group_name": "payload",
+        "sector": "Professional Services"
+    },
+    {
+        "post_title": "Origin Cranes Group Pty Ltd (Australia)",
+        "discovered": "2026-12-30 23:15:35.469935",
+        "description": "Origin Cranes Group Pty Ltd — crane hire / lifting — Australia",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "a8c2c81e-e862-5ebd-866c-a88a27cb2f01",
+        "group_name": "nullset",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "N.A.B Accounting and Tax Services Texas USA",
+        "discovered": "2026-12-30 23:15:34.343078",
+        "description": "N.A.B Accounting and Tax Services LLC — cpa / tax prep — Texas, USA",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "14152777-fdb2-56d4-888a-9bd46854e716",
+        "group_name": "nullset",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "Openly",
+        "discovered": "2026-12-30 23:15:07.625003",
+        "description": "Openly is a Boston-based home insurance company founded in 2017 that offers homeowners policies through independent insurance agents. It is privately held and partners with unaffiliated insurers that underwrite its policies.",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "3e9d2579-e1c6-5aab-90ee-5a908f0c7f38",
+        "group_name": "cuckleaks",
+        "sector": "Finance"
+    },
+    {
+        "post_title": "Sotheby's",
+        "discovered": "2026-12-30 23:15:06.531544",
+        "description": "Sotheby's is a British multinational corporation and one of the world's oldest and largest brokers of fine and decorative art, jewellery, and collectibles",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "7eb11633-57be-532a-9759-2a763db2355c",
+        "group_name": "cuckleaks",
+        "sector": "Unknown"
+    },
+    {
         "post_title": "arnamarketing.com",
         "discovered": "2026-12-30 21:15:08.090787",
         "description": "ARNA MARKETING DATA BREACH. 1+ TB of healthcare operations data leaked including 160K+ PHI records, medical decision documents, employee salary history, client pricing for Aetna an...",
@@ -370,89 +442,5 @@
         "misp_uuid": "7f91b865-f769-5499-a480-0bad0c752e1c",
         "group_name": "climax",
         "sector": "Unknown"
-    },
-    {
-        "post_title": "Co-op Kyushu",
-        "discovered": "2026-12-30 00:40:10.034740",
-        "description": "Website: https://kyushu.coop | Posted: Dec 29, 2026 | Publication deadline Jan 12, 2027, 22:40 UTC",
-        "link": "/listing/4f936d59dec1102b",
-        "magnet": null,
-        "screen": "screenshots/wasp/Co-op Kyushu.png",
-        "private": false,
-        "misp_uuid": "c3f0d1b0-7d5c-54c7-9ac7-435ef386718c",
-        "group_name": "wasp",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "mccabes.com",
-        "discovered": "2026-12-30 00:15:14.025393",
-        "description": "More info soon\nIt seems like leadership decided not to continue discussions after holidays...\nCountdown: 167h left",
-        "link": "/leak/mccabes/",
-        "magnet": null,
-        "screen": "screenshots/2027 dataleaks/mccabescom.png",
-        "private": false,
-        "misp_uuid": "67e96d21-753b-5371-8962-d658e16f1a10",
-        "group_name": "2027 dataleaks",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "gpdgroup.com",
-        "discovered": "2026-12-30 00:15:12.998821",
-        "description": "1392 files. Disclosure would expose client project information, receivables, contractual arrangements, vendor relationships and employee access information. That could damage client confidence and attract scrutiny from clients, contractors, employees and competitors.\nCountdown: 167h left",
-        "link": "/leak/gpdgroupcom/",
-        "magnet": null,
-        "screen": "screenshots/2027 dataleaks/gpdgroupcom.png",
-        "private": false,
-        "misp_uuid": "b0aacccb-6d04-5e7a-8011-4189981e0b95",
-        "group_name": "2027 dataleaks",
-        "sector": "Technology"
-    },
-    {
-        "post_title": "blendresorts.com",
-        "discovered": "2026-12-29 22:16:08.413764",
-        "description": "+20 221812828  , Blend Hotels and Resorts offers a diverse range of vacation experiences across multiple resorts, catering to families, couples, and wellness seekers. Their properties feature exceptional services, delightful cuisine, and a variety of activities, including water sports and spa treatments. With a focus on creating memorable moments, they provide tailored packages to enhance guests' stays. The resorts are designed to blend seamlessly into their surroundings, offering both tranquility and excitement for all types of travelers. Stolen: 512 GB. 684,706 Files",
-        "link": null,
-        "magnet": null,
-        "screen": null,
-        "private": false,
-        "misp_uuid": "375d5f85-034e-563f-9e81-25088c95970d",
-        "group_name": "m3rx",
-        "sector": "Hospitality"
-    },
-    {
-        "post_title": "Oliva & Associates CPAs",
-        "discovered": "2026-12-29 22:15:50.151735",
-        "description": "Oliva & Associates is a San Diego CPA firm offering personalized tax planning, financial consulting, and business services. They provide tax prep, IRS audit help, estate planning, and QuickBooks support with tailored, proactive service.",
-        "link": "/Company/Oliva/",
-        "magnet": null,
-        "screen": "screenshots/insomnia/Oliva & Associates CPAs.png",
-        "private": false,
-        "misp_uuid": "8d3f2922-e0c6-53af-8628-8a04aa6a03b1",
-        "group_name": "insomnia",
-        "sector": "Finance"
-    },
-    {
-        "post_title": "Howard McCray",
-        "discovered": "2026-12-29 22:15:46.070890",
-        "description": "The company Howard McCray fell victim to a cyberattack, resulting in the theft of more than 247 GB of confidential data. The stolen data includes confidential documents, financial information, personal data, and other important information about the company.",
-        "link": "http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=howard-mccray",
-        "magnet": null,
-        "screen": "screenshots/dark project/Howard McCray.png",
-        "private": false,
-        "misp_uuid": "a2018027-bcd8-5690-81c9-666ebac11560",
-        "group_name": "dark project",
-        "sector": "Technology"
-    },
-    {
-        "post_title": "Dorsey Trailer",
-        "discovered": "2026-12-29 22:15:44.973926",
-        "description": "Due to cyberattack on Dorsey Trailer more than 154 Gb of company personal data was stolen. Leakage contains big amount of sensitive data such as personal employees  documents, company's customers data, bank and financial information  documents. About 248,975 files are not secured by Dorsey Trailer for now.",
-        "link": "http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=dorsey-trailer",
-        "magnet": null,
-        "screen": "screenshots/dark project/Dorsey Trailer.png",
-        "private": false,
-        "misp_uuid": "c902316a-e8d3-5549-9d22-97a2cc461a0b",
-        "group_name": "dark project",
-        "sector": "Finance"
     }
 ]
