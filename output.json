@@ -1,5 +1,41 @@
 [
     {
+        "post_title": "Comune di Paratico",
+        "discovered": "2027-01-02 20:16:53.674782",
+        "description": "We stole more then 529gb data ,But they are lying to peoples we didn't stole any data ,we have too much sensitive data and also full records",
+        "link": "/blog/view/1798915593705802385_ckyU25VB",
+        "magnet": null,
+        "screen": "screenshots/hyflock/Comune di Paratico.png",
+        "private": false,
+        "misp_uuid": "2ae981f7-8594-5093-8b9a-ddf3a5091d5c",
+        "group_name": "hyflock",
+        "sector": "Technology"
+    },
+    {
+        "post_title": "in***ru",
+        "discovered": "2027-01-02 18:17:14.966178",
+        "description": "8BAD5D42898E481A · Russia",
+        "link": "/case/77289639-c7cc-9a0a-b62f-36047e5b537d",
+        "magnet": null,
+        "screen": "screenshots/redpipe/in***ru.png",
+        "private": false,
+        "misp_uuid": "7502feca-6335-586d-9910-2f49d21613bb",
+        "group_name": "redpipe",
+        "sector": "Unknown"
+    },
+    {
+        "post_title": "The Evaluation Company",
+        "discovered": "2027-01-02 16:21:33.805117",
+        "description": "Credential evaluation / relocation services - United States of America\nFounded in 1982, based in New York City, New York, The Evaluation Company human expertise and industry-leading technology to provide credential evaluations, expert opinions, and verifications that unlock opportunities around the world",
+        "link": "http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/?company=8db61c06-3bb7-42e2-bc7a-ac340ca60b46",
+        "magnet": null,
+        "screen": "screenshots/shiba/The Evaluation Company.png",
+        "private": false,
+        "misp_uuid": "3adc59ad-7942-5f16-b29f-0bb16f8077e4",
+        "group_name": "shiba",
+        "sector": "Government"
+    },
+    {
         "post_title": "ne***al",
         "discovered": "2027-01-02 10:17:23.043499",
         "description": "46A969F8CEC6EBC1 · Unknown",
@@ -154,89 +190,5 @@
         "misp_uuid": "454b7508-1556-54bf-b790-0d50e593dd91",
         "group_name": "paradox",
         "sector": "Legal"
-    },
-    {
-        "post_title": "rupp.edu.kh",
-        "discovered": "2027-01-01 20:17:27.774856",
-        "description": "Royal University of Phnom Penh (RUPP), Cambodia's oldest and largest public university, established in 1960. It provides information about academic programs, admissions, scholarships, research, university news, and student services. The university offers undergraduate and postgraduate programs in science, engineering, education, humanities, social sciences, and foreign languages.",
-        "link": "/blog/11ac6b8c40ceefc19fdefe1df6e614ab9f8ba80dd5f38c78ec6bc90f22668cdc",
-        "magnet": null,
-        "screen": "screenshots/kodot/ruppedukh.png",
-        "private": false,
-        "misp_uuid": "c773bcd5-f9f0-56ec-824e-a222e56126fc",
-        "group_name": "kodot",
-        "sector": "Education"
-    },
-    {
-        "post_title": "*****.gouv.fr",
-        "discovered": "2027-01-01 20:17:26.706331",
-        "description": "French Ministry...",
-        "link": "/blog/4821b80070a6e4cec911a0f632e4702e30d7342375f19a0ad50809abd1ebc631",
-        "magnet": null,
-        "screen": "screenshots/kodot/*****gouvfr.png",
-        "private": false,
-        "misp_uuid": "96759b10-4982-5b1e-b832-db828846fc54",
-        "group_name": "kodot",
-        "sector": "Nonprofit"
-    },
-    {
-        "post_title": "AXA Sigorta",
-        "discovered": "2027-01-01 18:40:23.191906",
-        "description": "Website: https://www.axasigorta.com.tr | Posted: Jan 1, 2027 | Publication deadline Jan 15, 2027, 17:00 UTC",
-        "link": "/listing/495b51ed7457bab7",
-        "magnet": null,
-        "screen": "screenshots/wasp/AXA Sigorta.png",
-        "private": false,
-        "misp_uuid": "462ffe61-e5bc-5561-9ae7-a8db3b6120ce",
-        "group_name": "wasp",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "islandsmilesdental.com",
-        "discovered": "2027-01-01 17:18:41.077752",
-        "description": "Island Smiles Dental Care\nWhere Your Smile Becomes Our Passion!\nAt Island Smiles Dental Care, we d...",
-        "link": "/post/5e1fea3eb87c3a18587cc252d05ab3f0",
-        "magnet": null,
-        "screen": "screenshots/lockbit5/islandsmilesdentalcom.png",
-        "private": false,
-        "misp_uuid": "f79ad085-622a-578e-9362-a7e6e8e4a4c5",
-        "group_name": "lockbit5",
-        "sector": "Healthcare"
-    },
-    {
-        "post_title": "tokengroup.com",
-        "discovered": "2027-01-01 17:18:39.967521",
-        "description": "Wuhu Token Sciences Co. Ltd, founded in 2000 and headquartered in Wuhu, Anhui, China, is a publicly...",
-        "link": "/post/541c2fbe7c28e2435f24045808fab60e",
-        "magnet": null,
-        "screen": "screenshots/lockbit5/tokengroupcom.png",
-        "private": false,
-        "misp_uuid": "e6e37fae-f381-5328-bac7-43d144371dd8",
-        "group_name": "lockbit5",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "posteitaliane.it",
-        "discovered": "2027-01-01 17:18:38.902038",
-        "description": "Poste Italiane is an integrated omni-channel services platform headquartered in Rome. Listed on the...",
-        "link": "/post/ac073379f77e8ed7ba8f5e67b0fba39d",
-        "magnet": null,
-        "screen": "screenshots/lockbit5/posteitalianeit.png",
-        "private": false,
-        "misp_uuid": "f14a5761-5f0c-56f1-abf7-b9e15030d11d",
-        "group_name": "lockbit5",
-        "sector": "Unknown"
-    },
-    {
-        "post_title": "elmobadara.com",
-        "discovered": "2027-01-01 17:18:37.808541",
-        "description": "Elmobadara is a friendly nonprofit organization that helps small business owners in Egypt turn their...",
-        "link": "/post/67cf0b700ee5f8f2d931db56fe85e3a8",
-        "magnet": null,
-        "screen": "screenshots/lockbit5/elmobadaracom.png",
-        "private": false,
-        "misp_uuid": "e0debc59-6ee3-51bf-9d1b-d60fd979db0e",
-        "group_name": "lockbit5",
-        "sector": "Nonprofit"
     }
 ]
