@@ -1,5 +1,101 @@
 [
     {
+        "post_title": "Sovos",
+        "discovered": "2027-01-02 01:18:40.703626",
+        "description": "Sovos is a global tax compliance and regulatory technology (RegTech) company that provides cloud-based software to help businesses automate tax calculations, e-invoicing, tax reporting and regulatory compliance. Operating across approximately 200 countries, Sovos serves multinational corporations and large enterprises, helping them navigate complex and evolving tax regulations while reducing compliance risks and administrative costs.\n\nWe hold ~26.5M records: SAF-T production data across 118 orgs (114 active) and 2,275 projects — 24,405,348 useful PII rows with names, tax IDs, emails, phones and addresses — plus 2,126,443 insured rows from IPT bordereaux and attachments, the SCI/Salesforce directory, developer-portal API keys for 16 EMEA production products, Belgian and ES/PT/DE tax returns, and a 600-user Zendesk dump.",
+        "link": "/post/sovos",
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "2234370b-118b-5160-94e6-cd2df0bb564e",
+        "group_name": "whitearmor",
+        "sector": "Technology"
+    },
+    {
+        "post_title": "Burgess Yachts",
+        "discovered": "2027-01-02 00:18:02.099099",
+        "description": "Status: NOT YET EXPOSED - DISCLOSURE STRATEGY IN PROGRESS\nDeadline: 2027-01-08T21:26:53+01:00\nDomain: burgessyachts.com\nSector: Luxury Superyacht Services — London (United Kingdom)\nAffected individuals: ~155,964*\nRecords exposed: 575,946\nData categories: 9\nGeographic scope: US · UK · FR · 200+ countries\nData period: 2007–2026",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "0c2acfaa-1b20-56dd-bf2b-8541006fcaec",
+        "group_name": "h4x0r laab",
+        "sector": "Technology"
+    },
+    {
+        "post_title": "Y.CO (moodboard PII + gated inventory exposure)",
+        "discovered": "2027-01-02 00:18:00.978562",
+        "description": "Status: EXPOSED\nDomain: y.co\nSector: Luxury Yachting — Monaco (Monaco)\nAffected individuals: ~452*\nRecords exposed: 4,207\nData categories: 4\nGeographic scope: MC · UK · US · NZ\nData period: 2025–2026",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "595244e4-7356-5702-a1f0-7d08a6e054ff",
+        "group_name": "h4x0r laab",
+        "sector": "Technology"
+    },
+    {
+        "post_title": "Sanlorenzoyacht.com (Appdealer customer records + Staff)",
+        "discovered": "2027-01-02 00:17:59.940616",
+        "description": "Status: EXPOSED\nDomain: sanlorenzoyacht.com\nSector: Luxury Yachting — Ameglia (Italy)\nAffected individuals: ~5,216*\nRecords exposed: 6,017\nData categories: 7\nGeographic scope: IT · DE · FR · 40+ countries\nData period: 2020–2025",
+        "link": null,
+        "magnet": null,
+        "screen": null,
+        "private": false,
+        "misp_uuid": "4f9cb5b2-1a71-5b6b-82ab-a54394584506",
+        "group_name": "h4x0r laab",
+        "sector": "Technology"
+    },
+    {
+        "post_title": "ISOGROUPE",
+        "discovered": "2027-01-01 23:18:10.672264",
+        "description": "ISOGROUPE is a Luxembourg-based group of seven specialised companies providing services in construction, renovation, building maintenance, electrical works, cleaning, landscaping and visual communications. Based in Soleuvre, Luxembourg, the group employs over 200 people and offers integrated solutions for a wide range of projects.",
+        "link": "/posts/1dc536de-7442-4d31-9642-56dfada9c947",
+        "magnet": null,
+        "screen": "screenshots/payload/ISOGROUPE.png",
+        "private": false,
+        "misp_uuid": "92498ba2-3536-5d6b-abcb-d9bc450e2289",
+        "group_name": "payload",
+        "sector": "Real Estate"
+    },
+    {
+        "post_title": "RUMP STRAHLANLAGEN GmbH & Co. KG",
+        "discovered": "2027-01-01 23:18:09.590682",
+        "description": "RUMP STRAHLANLAGEN GmbH & Co. KG is a German family-owned engineering company founded in 1969 and based in Salzkotten, Germany. The company specializes in the design and manufacture of industrial shot blasting equipment and systems for surface cleaning, finishing, and strengthening of metal components.",
+        "link": "/posts/4cd1aed7-9fb0-4a77-9fbe-4d16faf214ad",
+        "magnet": null,
+        "screen": "screenshots/payload/RUMP STRAHLANLAGEN GmbH & Co KG.png",
+        "private": false,
+        "misp_uuid": "d5ef2e18-da6c-5900-a63a-157c766f8eb6",
+        "group_name": "payload",
+        "sector": "Manufacturing"
+    },
+    {
+        "post_title": "Springer GmbH",
+        "discovered": "2027-01-01 23:18:08.614481",
+        "description": "Springer GmbH is a German manufacturing and trading company specializing in the production and supply of stainless steel pipe fittings, flanges, bends, valves, and other industrial components. The company serves industrial clients and wholesale distributors across Europe, with production and warehousing facilities in Germany and ISO 9001:2015 certification.",
+        "link": "/posts/b5a5e113-04c5-4749-b931-a341661ab734",
+        "magnet": null,
+        "screen": "screenshots/payload/Springer GmbH.png",
+        "private": false,
+        "misp_uuid": "76a365ea-ca18-570e-a742-f4e3f608cc94",
+        "group_name": "payload",
+        "sector": "Manufacturing"
+    },
+    {
+        "post_title": "Chartwell Law",
+        "discovered": "2027-01-01 23:18:07.466289",
+        "description": "No contact. Time wasted. Full publication.",
+        "link": "/post/y7hi7zds",
+        "magnet": null,
+        "screen": "screenshots/paradox/Chartwell Law.png",
+        "private": false,
+        "misp_uuid": "454b7508-1556-54bf-b790-0d50e593dd91",
+        "group_name": "paradox",
+        "sector": "Legal"
+    },
+    {
         "post_title": "rupp.edu.kh",
         "discovered": "2027-01-01 20:17:27.774856",
         "description": "Royal University of Phnom Penh (RUPP), Cambodia's oldest and largest public university, established in 1960. It provides information about academic programs, admissions, scholarships, research, university news, and student services. The university offers undergraduate and postgraduate programs in science, engineering, education, humanities, social sciences, and foreign languages.",
@@ -442,17 +538,5 @@
         "misp_uuid": "f2e8d01d-9e5c-5fa5-915f-4079f585a15e",
         "group_name": "wasp",
         "sector": "Healthcare"
-    },
-    {
-        "post_title": "Stryker",
-        "discovered": "2026-12-31 23:16:24.544139",
-        "description": "Stryker is a Fortune 500 American medical technology company — the world's largest orthopaedic implant maker alongside surgical equipment, neurovascular devices, and hospital communication systems (Vocera). It employs 56,000 people and sells to hospitals and surgeons in over 100 countries.\n\nWe hold Stryker's medical device and hospital infrastructure data: 62,864 SmartMedic ICU device records (serial numbers, bed assignments, hospital IDs, connection status), 1,722 PIPA audit records, 5,470 AEM DAM assets (19GB), Supabase project databases (inventory systems with connection strings), plus a full attack-surface map — 3,936 subdomains, 797 live hosts, hardcoded SAP/Mule production credentials in their storefront JS, and 30 verified employee emails including the CEO and CFO. Hardcoded APIM keys, dangling subdomain takeovers, and exposed clinical platforms (SurgiCount, LIFENET, Device Manager, Image Store).\n\nOur demand is $15,000,000 in BTC. Instructions to follow by email.\n\nIf you do not receive them, our contact information can be found bellow.\n\nSession: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67\nEmail: whitearmorrxd@proton.me",
-        "link": "/post/stryker",
-        "magnet": null,
-        "screen": "screenshots/whitearmor/Stryker.png",
-        "private": false,
-        "misp_uuid": "7c644a1a-ee3d-53b6-9829-76007eac4c45",
-        "group_name": "whitearmor",
-        "sector": "Technology"
     }
 ]
